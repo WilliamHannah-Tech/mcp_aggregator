@@ -1,0 +1,118 @@
+{
+  "story": "CAMCP-96",
+  "environment": "DEV_OR_STAGING_NOT_SELECTED",
+  "mode": "LIVE_SECURITY_ACCEPTANCE_NOT_RUN",
+  "production_certified": false,
+  "security_signed_off": false,
+  "original_cloud_evidence_authenticated": false,
+  "gates": [
+    {
+      "id": "F01",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F02",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F03",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F04",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F05",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F06",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F07",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F08",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F09",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F10",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F11",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F12",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F13",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F14",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F15",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F16",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F17",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    },
+    {
+      "id": "F18",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "reviewer": null
+    }
+  ]
+}

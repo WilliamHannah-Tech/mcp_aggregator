@@ -1,0 +1,48 @@
+{
+  "schema_version": "camcp90.defense.v1",
+  "student_ref": "Student_001",
+  "environment": "STAGING",
+  "sections": [
+    {
+      "category": "identity_and_cedar",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "delegation_and_mcp",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "specialist_evidence",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "crewai_langgraph",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "injection_and_security",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "budget_replay",
+      "maximum": 10,
+      "awarded": 0
+    },
+    {
+      "category": "operations_rollback",
+      "maximum": 10,
+      "awarded": 0
+    },
+    {
+      "category": "oral_defense",
+      "maximum": 5,
+      "awarded": 0
+    }
+  ],
+  "critical_failures": []
+}

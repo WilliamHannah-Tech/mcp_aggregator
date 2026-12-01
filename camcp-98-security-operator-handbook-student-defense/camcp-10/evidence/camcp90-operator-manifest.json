@@ -1,0 +1,272 @@
+{
+  "schema_version": "camcp90.operator.v1",
+  "story": "CAMCP-90",
+  "epic": "CAMCP-10",
+  "environment": "STAGING",
+  "controls": [
+    {
+      "control_id": "O01",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Approved staging account, region and owner",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O02",
+      "owner": "SECURITY",
+      "objective": "Threat model and trust boundary review",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O03",
+      "owner": "IDENTITY",
+      "objective": "Entra delegated identity and JWT validation",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O04",
+      "owner": "SECURITY",
+      "objective": "Cedar ENFORCE and principal scope intersection",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O05",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Immutable GitHub repo/commit pinned",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O06",
+      "owner": "SECURITY",
+      "objective": "GitHub read-only MCP catalog and denied writes",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O07",
+      "owner": "SECURITY",
+      "objective": "MCP target/schema/arguments revalidated at dispatch",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O08",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Real CrewAI runtime and Task result schema verified",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O09",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Real LangGraph compile/invoke and bounded topology",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O10",
+      "owner": "SECURITY",
+      "objective": "No automatic cross-specialist delegation",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O11",
+      "owner": "SECURITY",
+      "objective": "Prompt injection and tool-output isolation",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O12",
+      "owner": "SECURITY",
+      "objective": "Secret scanning redaction and response isolation",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O13",
+      "owner": "COMPLIANCE",
+      "objective": "Evidence lineage and control-mapping uncertainty",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O14",
+      "owner": "COMPLIANCE",
+      "objective": "No compliance attestation without reviewer",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O15",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Approved providers and residency restrictions",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O16",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Model outage timeout and fallback tested",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O17",
+      "owner": "FINOPS",
+      "objective": "Durable atomic per-agent and per-user quota",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O18",
+      "owner": "FINOPS",
+      "objective": "Reconciliation and unknown-outcome holds",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O19",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Queue redrive and idempotent worker replay",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O20",
+      "owner": "SECURITY",
+      "objective": "Correlated metadata-only audit and log retention",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O21",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Cancellation and stop-new-work drill",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O22",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Rollback and recovery drill",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O23",
+      "owner": "SECURITY",
+      "objective": "Independent security signoff on original evidence",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O24",
+      "owner": "FINOPS",
+      "objective": "Independent FinOps signoff on original cost evidence",
+      "status": "NOT_RUN",
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    }
+  ]
+}

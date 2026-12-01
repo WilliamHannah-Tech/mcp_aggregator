@@ -1,0 +1,17 @@
+{
+  "actual_cloud_calls": false,
+  "counts": {
+    "BLOCKED": 0,
+    "FAIL": 0,
+    "NOT_RUN": 32,
+    "PASS": 0
+  },
+  "inventory_references_entered": 0,
+  "live_execution_verified": false,
+  "live_gate_total": 32,
+  "mode": "STRUCTURAL_REVIEW_ONLY",
+  "production_certified": false,
+  "signatures_verified": false,
+  "story": "CAMCP-81",
+  "structurally_complete": false
+}

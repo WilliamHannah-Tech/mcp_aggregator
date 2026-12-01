@@ -1,0 +1,67 @@
+{
+  "story": "CAMCP-10",
+  "mode": "OFFLINE_SYNTHETIC_CREW_REHEARSAL",
+  "real_crewai_invoked": false,
+  "langgraph_invoked": false,
+  "github_accessed": false,
+  "mcp_dispatched": false,
+  "live_authorization_verified": false,
+  "compliance_certified": false,
+  "specialists": [
+    {
+      "role": "repository",
+      "allow_delegation": false,
+      "tools_attached": 0
+    },
+    {
+      "role": "security",
+      "allow_delegation": false,
+      "tools_attached": 0
+    },
+    {
+      "role": "compliance",
+      "allow_delegation": false,
+      "tools_attached": 0
+    }
+  ],
+  "delegation_fingerprint": "7d3f5c10a86463da1fe596ca249201e2873e0b73f06d64aef88b96634005e986",
+  "findings": [
+    {
+      "role": "repository",
+      "code": "DEPENDENCY_MANIFEST",
+      "severity": "INFO",
+      "path": "requirements.txt",
+      "line": 1,
+      "file_sha256": "4b8183101fd19f071771805a42a31fbb234a7961921fdb8b783a279755a1b5d5",
+      "control_ref": null
+    },
+    {
+      "role": "security",
+      "code": "PUBLIC_BUCKET_FLAG",
+      "severity": "HIGH",
+      "path": "infra/storage.tf",
+      "line": 3,
+      "file_sha256": "043a07e0e21b060e201e55db091cfdabed1fe5ec8b1673adbd1d7942ad3feb05",
+      "control_ref": null
+    },
+    {
+      "role": "security",
+      "code": "BROAD_WORKFLOW_PERMISSIONS",
+      "severity": "MEDIUM",
+      "path": ".github/workflows/build.yml",
+      "line": 2,
+      "file_sha256": "9c8eb95f6d62d1e3504a9eabe801dc6a7a248f229ef3d8ff299ce0f4987d8e1e",
+      "control_ref": null
+    },
+    {
+      "role": "compliance",
+      "code": "CONTROL_REVIEW_NEEDED",
+      "severity": "MEDIUM",
+      "path": "infra/storage.tf",
+      "line": 3,
+      "file_sha256": "043a07e0e21b060e201e55db091cfdabed1fe5ec8b1673adbd1d7942ad3feb05",
+      "control_ref": "Control_AC3"
+    }
+  ],
+  "validated_evidence_count": 4
+}

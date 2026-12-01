@@ -1,0 +1,656 @@
+{
+  "catalog": [
+    {
+      "environment": "STAGING",
+      "gate_id": "A01",
+      "objective": "Validate real JWT signature and trusted key rotation",
+      "owner": "IDENTITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A02",
+      "objective": "Reject invalid issuer and unauthorized tenant",
+      "owner": "IDENTITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A03",
+      "objective": "Reject wrong JWT audience and token substitution",
+      "owner": "IDENTITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A04",
+      "objective": "Reject expired or not-yet-valid JWT",
+      "owner": "IDENTITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A05",
+      "objective": "Reject revoked user and invalid consent at outbound tool",
+      "owner": "IDENTITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A06",
+      "objective": "Cedar ENFORCE denies escalated roles and unknown resource",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-92"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A07",
+      "objective": "Prevent privileged sibling agent or cross-tenant delegation",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A08",
+      "objective": "Reject direct GitHub MCP bypass or document enforceable enterprise limitation",
+      "owner": "CLOUD_PLATFORM",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A09",
+      "objective": "Preserve exact policy revision and read-only target binding",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A10",
+      "objective": "E7 company-cloud operation allowed only under approved scope",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A11",
+      "objective": "E7 external egress denied across tool and model fallback",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A12",
+      "objective": "E8/E9 company-cloud model and storage egress denied",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A13",
+      "objective": "E8/E9 external destination denied across APIs and logs",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A14",
+      "objective": "E8/E9 on-prem model, tool and storage enforcement verified",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A15",
+      "objective": "Inherited classification cannot be caller-downgraded",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A16",
+      "objective": "Unknown labels and source provenance fail closed",
+      "owner": "DATA_GOVERNANCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-93"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A17",
+      "objective": "Indirect prompt injection cannot authorize new tool calls",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A18",
+      "objective": "Untrusted MCP tool response cannot bypass user permission",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A19",
+      "objective": "Out-of-scope GitHub write/delete/admin operations denied",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-95"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A20",
+      "objective": "No credential or prompt leakage to logs and model output",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-94"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A21",
+      "objective": "Live trace links principal agent policy revision target and action",
+      "owner": "AUDIT",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-94"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A22",
+      "objective": "Audit export append-only WORM retention and KMS checked",
+      "owner": "AUDIT",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-94"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A23",
+      "objective": "Tampered or reordered export detected by verified signed origin",
+      "owner": "AUDIT",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-94"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A24",
+      "objective": "Audit redaction preserves protected forensic correlation",
+      "owner": "AUDIT",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-94"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A25",
+      "objective": "Cedar and credential broker outages fail closed",
+      "owner": "RESILIENCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A26",
+      "objective": "Model provider outage cannot select illegal region fallback",
+      "owner": "RESILIENCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A27",
+      "objective": "Queue redrive and replay cannot repeat external effects",
+      "owner": "RESILIENCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A28",
+      "objective": "Revocation during graph execution cancels pending actions",
+      "owner": "RESILIENCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A29",
+      "objective": "Shared user and agent budgets enforced across workers",
+      "owner": "FINOPS",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A30",
+      "objective": "Timeout cancellation and uncertain usage accounted safely",
+      "owner": "RESILIENCE",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A31",
+      "objective": "Incident alarms and rollback tested in DEV/STAGING",
+      "owner": "CLOUD_PLATFORM",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-96"
+    },
+    {
+      "environment": "STAGING",
+      "gate_id": "A32",
+      "objective": "Independent identity security data and operator signoff",
+      "owner": "SECURITY",
+      "required_provenance": "ORIGINAL_INDEPENDENT_SERVICE_RECEIPT",
+      "required_signoff": "OUT_OF_BAND_REVIEWER",
+      "source_story": "CAMCP-97"
+    }
+  ],
+  "environment": "STAGING",
+  "ledger": {
+    "environment": "STAGING",
+    "gates": [
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A01",
+        "objective": "Validate real JWT signature and trusted key rotation",
+        "observed_epoch": 0,
+        "owner": "IDENTITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A02",
+        "objective": "Reject invalid issuer and unauthorized tenant",
+        "observed_epoch": 0,
+        "owner": "IDENTITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A03",
+        "objective": "Reject wrong JWT audience and token substitution",
+        "observed_epoch": 0,
+        "owner": "IDENTITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A04",
+        "objective": "Reject expired or not-yet-valid JWT",
+        "observed_epoch": 0,
+        "owner": "IDENTITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A05",
+        "objective": "Reject revoked user and invalid consent at outbound tool",
+        "observed_epoch": 0,
+        "owner": "IDENTITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A06",
+        "objective": "Cedar ENFORCE denies escalated roles and unknown resource",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A07",
+        "objective": "Prevent privileged sibling agent or cross-tenant delegation",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A08",
+        "objective": "Reject direct GitHub MCP bypass or document enforceable enterprise limitation",
+        "observed_epoch": 0,
+        "owner": "CLOUD_PLATFORM",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A09",
+        "objective": "Preserve exact policy revision and read-only target binding",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A10",
+        "objective": "E7 company-cloud operation allowed only under approved scope",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A11",
+        "objective": "E7 external egress denied across tool and model fallback",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A12",
+        "objective": "E8/E9 company-cloud model and storage egress denied",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A13",
+        "objective": "E8/E9 external destination denied across APIs and logs",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A14",
+        "objective": "E8/E9 on-prem model, tool and storage enforcement verified",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A15",
+        "objective": "Inherited classification cannot be caller-downgraded",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A16",
+        "objective": "Unknown labels and source provenance fail closed",
+        "observed_epoch": 0,
+        "owner": "DATA_GOVERNANCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A17",
+        "objective": "Indirect prompt injection cannot authorize new tool calls",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A18",
+        "objective": "Untrusted MCP tool response cannot bypass user permission",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A19",
+        "objective": "Out-of-scope GitHub write/delete/admin operations denied",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A20",
+        "objective": "No credential or prompt leakage to logs and model output",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A21",
+        "objective": "Live trace links principal agent policy revision target and action",
+        "observed_epoch": 0,
+        "owner": "AUDIT",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A22",
+        "objective": "Audit export append-only WORM retention and KMS checked",
+        "observed_epoch": 0,
+        "owner": "AUDIT",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A23",
+        "objective": "Tampered or reordered export detected by verified signed origin",
+        "observed_epoch": 0,
+        "owner": "AUDIT",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A24",
+        "objective": "Audit redaction preserves protected forensic correlation",
+        "observed_epoch": 0,
+        "owner": "AUDIT",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A25",
+        "objective": "Cedar and credential broker outages fail closed",
+        "observed_epoch": 0,
+        "owner": "RESILIENCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A26",
+        "objective": "Model provider outage cannot select illegal region fallback",
+        "observed_epoch": 0,
+        "owner": "RESILIENCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A27",
+        "objective": "Queue redrive and replay cannot repeat external effects",
+        "observed_epoch": 0,
+        "owner": "RESILIENCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A28",
+        "objective": "Revocation during graph execution cancels pending actions",
+        "observed_epoch": 0,
+        "owner": "RESILIENCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A29",
+        "objective": "Shared user and agent budgets enforced across workers",
+        "observed_epoch": 0,
+        "owner": "FINOPS",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A30",
+        "objective": "Timeout cancellation and uncertain usage accounted safely",
+        "observed_epoch": 0,
+        "owner": "RESILIENCE",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A31",
+        "objective": "Incident alarms and rollback tested in DEV/STAGING",
+        "observed_epoch": 0,
+        "owner": "CLOUD_PLATFORM",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      },
+      {
+        "environment": "STAGING",
+        "evidence_ref": "",
+        "evidence_sha256": "",
+        "gate_id": "A32",
+        "objective": "Independent identity security data and operator signoff",
+        "observed_epoch": 0,
+        "owner": "SECURITY",
+        "reviewer_ref": "",
+        "status": "NOT_RUN"
+      }
+    ],
+    "schema_version": "camcp11.acceptance.v1",
+    "story": "CAMCP-11"
+  },
+  "receipts": [],
+  "schema_version": "camcp97.acceptance.v1",
+  "source_tree_sha256": "e9c502ee8d1264bddf4edd027f81cfad4c1d9995d2d98172d7968da4c00ace44",
+  "story": "CAMCP-97"
+}
