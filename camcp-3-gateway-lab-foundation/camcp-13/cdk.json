@@ -1,0 +1,7 @@
+{
+  "app": "python -m infrastructure.app",
+  "context": {
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/core:validateSnapshotRemovalPolicy": true
+  }
+}
