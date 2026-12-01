@@ -1,0 +1,12 @@
+{
+  "independent_signoff_verified": false,
+  "mode": "UNAUTHENTICATED_LIVE_EVIDENCE_STRUCTURE_ONLY",
+  "no_downstream_effect_verified": false,
+  "original_gateway_logs_authenticated": false,
+  "original_github_events_checked": false,
+  "passed_asserted": 0,
+  "production_certified": false,
+  "release_ready": false,
+  "signed_denial_evidence_authenticated": false,
+  "total": 22
+}

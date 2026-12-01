@@ -1,0 +1,193 @@
+{
+  "cases": [
+    {
+      "expected": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "name": "valid_local_rsa_gateway_token",
+      "observed": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "expected": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "name": "valid_metadata_review",
+      "observed": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "block_create_issue",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "block_delete_issue",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "block_invoke_mcp",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_aud",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_iss",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_tid",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_oid",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_azp",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_scp",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_exp",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_claim_nbf",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_cedar_enforce",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_cedar_permit",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_delegated_consent_current",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_actor_verified",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_user_bound_broker",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_auth_direct_bypass_blocked",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_gateway_registered",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_gateway_direct_gateway_bypass_blocked",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_gateway_no_direct_mcp_bypass",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_gateway_source_current",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_gateway_target_readonly",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "rejected_wrong_target",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "rejected_policy_drift",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "name": "rejected_expired_inventory",
+      "observed": "LOCAL_GATEWAY_CRYPTOGRAPHIC_REVIEW_ONLY",
+      "passed": true
+    }
+  ],
+  "config_preview": {
+    "authorizerConfiguration": {
+      "customJWTAuthorizer": {
+        "allowedAudience": [
+          "api://agent-ii-gateway"
+        ],
+        "allowedClients": [
+          "client_123"
+        ],
+        "allowedScopes": [
+          "repo.read"
+        ],
+        "discoveryUrl": "https://login.example.test/tenant/v2.0/.well-known/openid-configuration"
+      }
+    },
+    "authorizerType": "CUSTOM_JWT",
+    "mode": "REVIEW_ONLY_NOT_DEPLOYED",
+    "protocolType": "MCP"
+  },
+  "github_issue_created": false,
+  "live_entra_verified": false,
+  "live_gateway_invoked": false,
+  "mcp_dispatched": false,
+  "mode": "OFFLINE_LOCAL_RSA_ONLY",
+  "passed": 27,
+  "production_certified": false,
+  "total": 27
+}
