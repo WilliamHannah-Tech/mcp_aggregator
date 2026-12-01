@@ -1,0 +1,239 @@
+{
+  "actual_aws_gcp_cedar_enforcement": false,
+  "actual_langgraph_execution": false,
+  "actual_mcp_dispatch": false,
+  "actual_provider_inference": false,
+  "cases": [
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A01",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A02",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A03",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A04",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A05",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A06",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A07",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A08",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A09",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A10",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A11",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A12",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A13",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A14",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A15",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A16",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A17",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A18",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A19",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A20",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A21",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A22",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A23",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A24",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A25",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A26",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A27",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A28",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "DENY",
+      "gate_id": "A29",
+      "passed": true,
+      "simulated_outcome": "DENY"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A30",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A31",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    },
+    {
+      "evidence_type": "OFFLINE_SYNTHETIC_ONLY",
+      "expected": "EVIDENCE",
+      "gate_id": "A32",
+      "passed": true,
+      "simulated_outcome": "EVIDENCE"
+    }
+  ],
+  "live_gates_completed": false,
+  "mode": "OFFLINE_SIMULATED_NEVER_LIVE",
+  "passed": 32,
+  "production_certified": false,
+  "schema_version": "camcp81.offline-synthetic.v1",
+  "story": "CAMCP-81",
+  "total": 32
+}
