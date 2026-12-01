@@ -1,0 +1,259 @@
+{
+  "controls": [
+    {
+      "control_id": "O01",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "authorized_dev_staging_environment",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O02",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "owner_and_jira_change_approval",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O03",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "dependency_lock_and_sbom_review",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O04",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "pinned_graph_compile_and_invoke",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O05",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "route_direct_bypass_proof",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O06",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "entra_graph_and_cedar_enforce",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O07",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "gateway_iam_direct_bypass_block",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O08",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "bedrock_models_region_iam",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O09",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "vertex_models_project_identity",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O10",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "local_ollama_egress_allowlist",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O11",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "classification_residency_retention",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O12",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "model_registry_revision_approval",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O13",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "protected_tool_catalog_schema",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O14",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "dispatch_time_args_consent_recheck",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O15",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "prompt_injection_negative_canaries",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O16",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "bounded_recursion_fanout_and_time",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O17",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "atomic_cost_token_budget_ledger",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O18",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "real_usage_reconciliation",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O19",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "audit_redaction_and_log_retention",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O20",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "provider_outage_and_fallback_quarantine",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O21",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "revoke_cancel_resume_and_replay",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O22",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "alerts_dashboards_and_oncall",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O23",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "approved_rollback_teardown_retention",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    },
+    {
+      "control_id": "O24",
+      "environment_ref": null,
+      "evidence_ref": null,
+      "name": "independent_security_and_student_handoff",
+      "reviewer_ref": null,
+      "state": "NOT_RUN"
+    }
+  ],
+  "environment": "DEV",
+  "grades": [
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 15,
+      "section": "identity_cedar_trust_boundaries"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 15,
+      "section": "direct_mcp_and_graph_routing"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 15,
+      "section": "provider_governance_and_residency"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 10,
+      "section": "graph_lifecycle_and_limits"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 15,
+      "section": "tool_call_prompt_injection_security"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 15,
+      "section": "budget_accounting_and_cancellation"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 10,
+      "section": "observability_rollback_operations"
+    },
+    {
+      "defense_ref": null,
+      "earned": 0,
+      "examiner_ref": null,
+      "max_points": 5,
+      "section": "individual_incident_defense"
+    }
+  ],
+  "schema_version": "camcp82.handoff.v1",
+  "security_reviewer_ref": null,
+  "signed_review_ref": null,
+  "story": "CAMCP-82"
+}

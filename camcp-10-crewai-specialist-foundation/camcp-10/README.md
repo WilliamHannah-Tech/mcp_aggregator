@@ -1,0 +1,40 @@
+# CAMCP-82 — LangGraph/LangChain Operator Handbook & Individual Defense
+
+Standalone offline deliverable for [CAMCP-82](https://theowaf.atlassian.net/browse/CAMCP-82), parent CAMCP-9. Includes seven-gate operator lab, 100-point student defense, 32 CAMCP-81 live test placeholders, 24 operator controls, strict evidence checker, and local negative tests.
+
+**Not cumulative:** previous CAMCP-80 code archive is unavailable in the current runtime. This package must be merged into the main `camcp-13` repository before claiming upstream regression or live runtime acceptance. No AWS/GCP/GitHub/MCP/LLM calls or deployments performed. All 56 acceptance checks are NOT_RUN.
+
+Read `docs/CAMCP-82-OPERATOR-HANDBOOK.md`, `docs/CAMCP-82-STUDENT-DEFENSE.md` and `docs/CAMCP-82-HANDOFF.md` first.
+
+```bash
+export PYTHONPATH=.
+python -m unittest discover -s tests -v
+python -m scripts.camcp82_handoff --mode review --live-ledger evidence/camcp81-live-ledger.json --operator-manifest evidence/camcp82-operator-manifest.json --out evidence/camcp82-review.json
+```
+
+Expected review exit code: **2**, incomplete. A fully populated ledger is only structural review, never a production security certificate.
+
+## CAMCP-81 — Adversarial Acceptance Harness (standalone with CAMCP-82)
+
+- `src/acceptance_runner.py`: 32 scenario-specific synthetic predicates, independent evidence-inventory requirements, anti-forgery and strict review-only status.
+- `scripts/camcp81_acceptance.py`: `simulate`, `inventory`, `review` CLI.
+- `tests/test_camcp81_acceptance.py`: negative tests for synthetic failure detection, evidence tampering, metadata proof, schema safety.
+- `docs/CAMCP-81-LIVE-ACCEPTANCE.md`: seven-gate live DEV/STAGING operator lab and exact A01–A32 matrix.
+- `docs/CAMCP-81-IMPLEMENTATION-STATUS.md`: source/live blocker table and merge instructions.
+- `evidence/camcp81-offline.json`: 32 *synthetic* passes; **not live certification**.
+- `evidence/camcp81-inventory.json`: 32 planned evidence sources, empty refs; `camcp81-live-ledger.json`: 32 NOT_RUN.
+- `evidence/camcp81-readiness.json`: incomplete review (exit 2).
+
+```bash
+export PYTHONPATH=.
+python -m unittest discover -s tests -q
+python -m scripts.camcp81_acceptance --mode simulate --out evidence/camcp81-offline.json
+python -m scripts.camcp81_acceptance --mode inventory --out evidence/camcp81-inventory.json
+python -m scripts.camcp81_acceptance --mode review --live-ledger evidence/camcp81-live-ledger.json --inventory evidence/camcp81-inventory.json --out evidence/camcp81-readiness.json
+```
+
+Do not confuse 32 synthetic predicate checks with 32 real DEV/STAGING results. The current source is a standalone CAMCP-81/82 handoff because cumulative CAMCP-75–80 files were unavailable. No live model/MCP/Entra/Cedar/GitHub calls were made.
+
+## CAMCP-10 — CrewAI Specialist Agents (epic foundation)
+
+New `src/crew_contracts.py` contains strict source-only principal/role/path/tool scope intersection, specialist blueprints with `allow_delegation=false`, source-evidence anchors and typed repository, security and compliance findings. `scripts/camcp10_demo.py` scans only the synthetic `demo_repo` and produces a redacted offline findings report. `docs/CAMCP-10.md` is a seven-gate lab with C01–C16 real DEV/STAGING gates **NOT_RUN**. The CrewAI and LangGraph packages are not available in this runtime; no real specialist agents or MCP calls were run. Jira: CAMCP-83–CAMCP-90. This extends only the available CAMCP-81/82 handoff, not the unavailable earlier cumulative source.

@@ -1,0 +1,31 @@
+{
+  "academic_threshold_met": false,
+  "environment": "DEV",
+  "epic": "CAMCP-9",
+  "evidence_authenticity_verified": false,
+  "langgraph_runtime_executed": false,
+  "live_cloud_tests_executed": false,
+  "live_counts": {
+    "BLOCKED": 0,
+    "FAIL": 0,
+    "NOT_RUN": 32,
+    "PASS": 0
+  },
+  "live_gate_total": 32,
+  "mode": "STRUCTURAL_REVIEW_ONLY",
+  "models_invoked": false,
+  "operator_counts": {
+    "BLOCKED": 0,
+    "FAIL": 0,
+    "NOT_RUN": 24,
+    "PASS": 0
+  },
+  "operator_total": 24,
+  "production_certified": false,
+  "reviewer_signature_verified": false,
+  "score": 0,
+  "story": "CAMCP-82",
+  "structurally_complete": false,
+  "tools_dispatched": false,
+  "total_points": 100
+}
