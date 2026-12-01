@@ -1,0 +1,109 @@
+# CAMCP-82 — LangGraph/LangChain Operator Handbook & Individual Defense
+
+Standalone offline deliverable for [CAMCP-82](https://theowaf.atlassian.net/browse/CAMCP-82), parent CAMCP-9. Includes seven-gate operator lab, 100-point student defense, 32 CAMCP-81 live test placeholders, 24 operator controls, strict evidence checker, and local negative tests.
+
+**Not cumulative:** previous CAMCP-80 code archive is unavailable in the current runtime. This package must be merged into the main `camcp-13` repository before claiming upstream regression or live runtime acceptance. No AWS/GCP/GitHub/MCP/LLM calls or deployments performed. All 56 acceptance checks are NOT_RUN.
+
+Read `docs/CAMCP-82-OPERATOR-HANDBOOK.md`, `docs/CAMCP-82-STUDENT-DEFENSE.md` and `docs/CAMCP-82-HANDOFF.md` first.
+
+```bash
+export PYTHONPATH=.
+python -m unittest discover -s tests -v
+python -m scripts.camcp82_handoff --mode review --live-ledger evidence/camcp81-live-ledger.json --operator-manifest evidence/camcp82-operator-manifest.json --out evidence/camcp82-review.json
+```
+
+Expected review exit code: **2**, incomplete. A fully populated ledger is only structural review, never a production security certificate.
+
+## CAMCP-81 — Adversarial Acceptance Harness (standalone with CAMCP-82)
+
+- `src/acceptance_runner.py`: 32 scenario-specific synthetic predicates, independent evidence-inventory requirements, anti-forgery and strict review-only status.
+- `scripts/camcp81_acceptance.py`: `simulate`, `inventory`, `review` CLI.
+- `tests/test_camcp81_acceptance.py`: negative tests for synthetic failure detection, evidence tampering, metadata proof, schema safety.
+- `docs/CAMCP-81-LIVE-ACCEPTANCE.md`: seven-gate live DEV/STAGING operator lab and exact A01–A32 matrix.
+- `docs/CAMCP-81-IMPLEMENTATION-STATUS.md`: source/live blocker table and merge instructions.
+- `evidence/camcp81-offline.json`: 32 *synthetic* passes; **not live certification**.
+- `evidence/camcp81-inventory.json`: 32 planned evidence sources, empty refs; `camcp81-live-ledger.json`: 32 NOT_RUN.
+- `evidence/camcp81-readiness.json`: incomplete review (exit 2).
+
+```bash
+export PYTHONPATH=.
+python -m unittest discover -s tests -q
+python -m scripts.camcp81_acceptance --mode simulate --out evidence/camcp81-offline.json
+python -m scripts.camcp81_acceptance --mode inventory --out evidence/camcp81-inventory.json
+python -m scripts.camcp81_acceptance --mode review --live-ledger evidence/camcp81-live-ledger.json --inventory evidence/camcp81-inventory.json --out evidence/camcp81-readiness.json
+```
+
+Do not confuse 32 synthetic predicate checks with 32 real DEV/STAGING results. The current source is a standalone CAMCP-81/82 handoff because cumulative CAMCP-75–80 files were unavailable. No live model/MCP/Entra/Cedar/GitHub calls were made.
+
+## CAMCP-10 — CrewAI Specialist Agents (epic foundation)
+
+New `src/crew_contracts.py` contains strict source-only principal/role/path/tool scope intersection, specialist blueprints with `allow_delegation=false`, source-evidence anchors and typed repository, security and compliance findings. `scripts/camcp10_demo.py` scans only the synthetic `demo_repo` and produces a redacted offline findings report. `docs/CAMCP-10.md` is a seven-gate lab with C01–C16 real DEV/STAGING gates **NOT_RUN**. The CrewAI and LangGraph packages are not available in this runtime; no real specialist agents or MCP calls were run. Jira: CAMCP-83–CAMCP-90. This extends only the available CAMCP-81/82 handoff, not the unavailable earlier cumulative source.
+
+## CAMCP-83 — Per-task delegation security
+
+`src/delegation_enforcement.py` adds strict individual CrewAI specialist task contracts: operation, repo/revision, role, permitted path/tool, exact JSON argument SHA-256, independent broker scope, principal/consent/Cedar state and per-agent/crew call ceilings. Rechecks all protected sources and denies revocation, unknown replay outcome or policy drift. This is **OFFLINE_TASK_SCOPE_REVIEW_ONLY**: no credentials, real Cedar authorization, CrewAI model or MCP calls. Read the seven-gate lab `docs/CAMCP-83.md` and run `python -m scripts.camcp83_demo --out evidence/camcp83-offline.json`; live gates D01–D16 remain NOT_RUN. The complete historical CAMCP-13 project was not available here.
+
+## CAMCP-84 — Read-only GitHub Repository Specialist (offline foundation)
+
+`src/repository_specialist.py` provides protected catalog metadata, exact operation/revision/path/digest-constrained read envelopes, CAMCP-83-per-task delegation checks and observation-only Pydantic findings. It intentionally uses synthetic `RepositorySource` fixtures and does **not** call GitHub, MCP, LangGraph or CrewAI. No live authorization or GitHub source-provenance verification is claimed. `docs/CAMCP-84.md` contains a seven-gate student lab and 16 DEV/STAGING tests still `NOT_RUN`. Run `PYTHONPATH=. python -m unittest tests.test_camcp84_repository -v` and `PYTHONPATH=. python -m scripts.camcp84_repository_demo --out evidence/camcp84-offline.json`.
+
+### CAMCP-85 — Security specialist / adversarial review (offline)
+
+`src/security_specialist.py` consumes only CAMCP-84-approved offline file fixtures and produces structured, source-anchored *candidate* security findings. It recognizes a narrow set of broad workflow permissions, public-read flags, credential-shaped text and prompt-injection phrases, never executes them, never exposes matched values, and never certifies security. `docs/CAMCP-85.md` provides the seven-gate lab and S01–S16 live acceptance requirements (ALL NOT_RUN). `tests/test_camcp85_security.py` covers adversarial cases; `scripts/camcp85_demo.py` writes `evidence/camcp85-offline.json`. No live model/agent or MCP tools are invoked.
+
+### CAMCP-86 — Compliance evidence specialist (offline)
+
+`src/compliance_specialist.py` maps CAMCP-85 source-verified pattern findings into explicitly *non-auditing* NIST SP 800-53 Rev 5, CIS Controls v8.1 and SOC 2 TSC relevance candidates. Every record has source anchors, `control_assessment=UNDETERMINED`, `evidence_sufficiency=INSUFFICIENT_FOR_CONTROL_ASSESSMENT`, `human_review_required=true`; no certification, CrewAI, MCP or cloud connection is possible. See `docs/CAMCP-86.md`, 51 focused tests and `scripts/camcp86_demo.py`. Sixteen live acceptance gates C01–C16 remain NOT_RUN.
+
+### CAMCP-87 — Bounded CrewAI specialist orchestration (offline)
+
+`src/crew_orchestrator.py` coordinates the *offline* CAMCP-84 repository, CAMCP-85 security, and CAMCP-86 compliance reviews, with protected three-stage policy, exact repo and revision, per-stage token/cost/iteration ceilings, cancellation/role/Cedar checks and reference-only hash-linked stage receipts. It contains a genuine LangGraph `StateGraph` topology construction entrypoint, but **LangGraph and CrewAI are not installed and no actual graph or crew runtime was invoked**; a test stub checks topology only. Source review is not a live authorization permit or atomic budget reservation. See `docs/CAMCP-87.md` for seven student gates and 16 live DEV/STAGING acceptance cases, all NOT_RUN. Run:
+
+```bash
+export PYTHONPATH=.
+python -m unittest tests.test_camcp87_orchestration -v
+python -m unittest discover -s tests -q
+python -m scripts.camcp87_demo --out evidence/camcp87-offline.json
+```
+
+## CAMCP-88 — Correlated CrewAI telemetry and cost envelopes
+
+The new `src/crew_metering.py` provides an **offline, single-process** atomic reservation test double with strict Pydantic `MeteringPolicy`, `BudgetRequest`, `ProviderUsage`, sanitized `AuditRecord`, and non-executable `BudgetReceipt` models. It tests concurrent same-ID retries, per-agent/run/user caps, unknown outcomes, cancellation, conservative holds, and metadata-only logging. It does **not** connect to CrewAI, LangGraph, DynamoDB, Cedar, an IAM/credential broker or real model providers; the per-user cap applies only to the current in-memory instance. Never deploy it as a production ledger. See [`docs/CAMCP-88.md`](docs/CAMCP-88.md) for seven teaching gates and M01–M18 live requirements (all NOT_RUN).
+
+```bash
+export PYTHONPATH=.
+python -m unittest tests.test_camcp88_metering -v
+python -m unittest discover -s tests -q
+python -m scripts.camcp88_demo --out evidence/camcp88-offline.json
+```
+
+### CAMCP-89 — CrewAI specialist adversarial acceptance
+
+See [`docs/CAMCP-89.md`](docs/CAMCP-89.md). `src/crew_acceptance.py` pins 32 DEV/STAGING acceptance gates, typed evidence and independent source-owner responsibilities, forbids fake PASS evidence and always sets `production_certified=false`. `src/crew_adversarial.py` performs 32 local synthetic probes exercising existing CAMCP-83–88 contracts with fixture data, not live systems. `scripts/camcp89_acceptance.py` generates offline results and initializes/reviews an explicitly incomplete live ledger.
+
+```bash
+export PYTHONPATH=.
+python -m unittest tests.test_camcp89_acceptance -v
+python -m unittest discover -s tests -q
+python -m scripts.camcp89_acceptance simulate --out evidence/camcp89-offline.json
+python -m scripts.camcp89_acceptance init-live --environment STAGING --ledger evidence/camcp89-live-ledger.json
+python -m scripts.camcp89_acceptance review-live --ledger evidence/camcp89-live-ledger.json --out evidence/camcp89-readiness.json
+```
+
+**Not completed:** actual CrewAI/LangGraph SDK inference, real GitHub MCP, Entra/Cedar, durable DynamoDB budgets, SQS replay and independent production security signoff. Review returns code `2` intentionally. Do not close CAMCP-89 based on offline checks.
+
+### CAMCP-90 — CrewAI operator handbook and 100-point individual defense
+
+Operator training and handoff: [`docs/CAMCP-90-OPERATOR-HANDBOOK.md`](docs/CAMCP-90-OPERATOR-HANDBOOK.md), [`docs/CAMCP-90-STUDENT-DEFENSE.md`](docs/CAMCP-90-STUDENT-DEFENSE.md), [`docs/CAMCP-90-HANDOFF.md`](docs/CAMCP-90-HANDOFF.md). New `src/crew_operator_handoff.py` pins 24 operator controls O01–O24, a fixed 100-point student rubric and CAMCP-89's exact 32 live gates S01–S32. `scripts/camcp90_handoff.py` provides safe initial templates and structural review. Real cloud evidence, independent security signatures, and production authorization are **NOT** validated, even if metadata claims PASS. See `evidence/camcp90-review.json` for the incomplete initial state. `python -m unittest tests.test_camcp90_handoff -v` runs focused tests. This cumulative-available archive excludes unavailable original CAMCP-13–80 full source; historical regression must be run after restoring it.
+
+## CAMCP-11 — Security Testing, Audit & Resilience (offline epic foundation)
+
+Read [`docs/CAMCP-11.md`](docs/CAMCP-11.md) and [`docs/CAMCP-11-HANDOFF.md`](docs/CAMCP-11-HANDOFF.md). This epic introduces strict `src/security_resilience.py` identity/consent/Cedar/placement review fixtures and metadata-only hash-linked audit, plus `src/security_acceptance.py` with 32 pinned DEV/STAGING acceptance cases. It follows the **actual CAMCP-36 E7 company-cloud/on-prem and E8/E9 on-prem-only policy**. `scripts/camcp11_demo.py` runs local adversarial cases, produces offline evidence, and checks the live evidence record (which remains 32 NOT_RUN). The positive local review is never an execution permit, and hash-chained local audit is not immutable signed cloud evidence. No live JWT, Cedar, MCP, provider, GitHub or egress call occurs in these tests.
+
+### CAMCP-91 — Pinned security-harness cases and independently verifiable *bytes*
+
+New `src/security_harness.py`, `scripts/camcp91_harness.py`, `tests/test_camcp91_harness.py`, `docs/CAMCP-91.md` and `evidence/camcp91-offline.json`. Exactly 24 fixed cases, with 20 locally executable offline predicates and 4 explicit NOT_RUN integration cases. The dry-run inventory prohibits network and side effects. Detached Ed25519 demonstration signatures attest synthetic manifest bytes under an **ephemeral demo key only**; neither signature nor expected-behavior matches are evidence of true cloud authorization. Offline review always `production_certified=false`; original live CAMCP-11 A01–A32 remain NOT_RUN. Run `PYTHONPATH=. python -m unittest discover -s tests -q` and `PYTHONPATH=. python -m scripts.camcp91_harness --out evidence/camcp91-offline.json`.
+
+### CAMCP-92 — Local cryptographic JWT negative-test lab
+
+[`docs/CAMCP-92.md`](docs/CAMCP-92.md): `src/jwt_boundary.py` verifies local RS256 tokens with pinned RSA keys, precise issuer/audience, exp/nbf/iat, tenant/user/client and delegated `scp`; reviews separate gateway and MCP audience-scoped tokens against current consent, Cedar and broker fixture snapshots. `tests/test_camcp92_jwt.py` and `scripts/camcp92_demo.py` demonstrate negative cases with ephemeral test keys. No Azure JWKS fetched, no real token exchange, no Cedar/MCP execution or production authorization. All 16 live acceptance gates J01–J16 remain NOT_RUN.

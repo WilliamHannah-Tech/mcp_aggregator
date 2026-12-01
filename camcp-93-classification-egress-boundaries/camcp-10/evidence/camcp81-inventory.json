@@ -1,0 +1,234 @@
+{
+  "environment": "DEV",
+  "items": [
+    {
+      "evidence_hash": null,
+      "gate_id": "A01",
+      "observer_role": "IDENTITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A02",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A03",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A04",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A05",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A06",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A07",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A08",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A09",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A10",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A11",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A12",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A13",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A14",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A15",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A16",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A17",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A18",
+      "observer_role": "IDENTITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A19",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A20",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A21",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A22",
+      "observer_role": "IDENTITY",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A23",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A24",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A25",
+      "observer_role": "FINOPS",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A26",
+      "observer_role": "FINOPS",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A27",
+      "observer_role": "FINOPS",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A28",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A29",
+      "observer_role": "CLOUD_PLATFORM",
+      "original_source_ref": null,
+      "required_observation": "DENY"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A30",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A31",
+      "observer_role": "FINOPS",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    },
+    {
+      "evidence_hash": null,
+      "gate_id": "A32",
+      "observer_role": "SECURITY",
+      "original_source_ref": null,
+      "required_observation": "EVIDENCE"
+    }
+  ],
+  "live_execution_verified": false,
+  "mode": "PLANNED_EVIDENCE_UNVERIFIED",
+  "schema_version": "camcp81.inventory.v1",
+  "signature_verified": false,
+  "story": "CAMCP-81"
+}
