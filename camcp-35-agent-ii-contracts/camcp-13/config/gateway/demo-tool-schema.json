@@ -1,0 +1,4 @@
+[
+  {"name":"whoami","description":"Demo identity boundary status; does not disclose personal claims","inputSchema":{"type":"object","properties":{},"additionalProperties":false}},
+  {"name":"gateway_status","description":"Non-sensitive service health status","inputSchema":{"type":"object","properties":{},"additionalProperties":false}}
+]
