@@ -1,2 +1,3 @@
 -r requirements.txt
 pytest>=8,<10
+boto3>=1.34,<2  # Lambda runtime provides boto3; needed only to unit-test handlers

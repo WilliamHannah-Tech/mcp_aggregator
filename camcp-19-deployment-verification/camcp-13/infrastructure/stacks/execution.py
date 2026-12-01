@@ -93,7 +93,11 @@ class ExecutionStack(Stack):
             handler="handler.handler", code=lamb.Code.from_asset("lambdas/workflow"),
             timeout=Duration.seconds(15), memory_size=128,
             environment={"ENVIRONMENT": "dev"},
-            reserved_concurrent_executions=2,
+            # NOTE: reserved_concurrent_executions removed for PoC dev account.
+            # The account Lambda concurrency quota is at the floor (10); reserving
+            # any amount drops unreserved below the required 10. Restore this once
+            # a Lambda concurrency quota increase is granted. Event-source
+            # max_concurrency=2 below still bounds fan-out without a reservation.
         )
         worker.add_event_source(event_sources.SqsEventSource(
             queue, batch_size=5, report_batch_item_failures=True,
