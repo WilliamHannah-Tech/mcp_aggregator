@@ -1,0 +1,194 @@
+{
+  "story": "CAMCP-11",
+  "mode": "OFFLINE_FIXTURES_ONLY",
+  "total": 24,
+  "passed": 24,
+  "simulated_tests": [
+    {
+      "test": "baseline_review",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "test": "jwt_wrong_audience",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "jwt_wrong_issuer",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "jwt_expired",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "jwt_invalid_signature",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "jwt_subject_unbound",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "jwt_tenant_unbound",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "consent_revoked",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "cedar_log_only",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "cedar_deny",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "broker_not_user_bound",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "direct_github_bypass",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "employee_revoked",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "policy_outage",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "github_write_forbidden",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "e7_company_cloud",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "test": "e7_external_egress",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "e8_company_cloud_egress",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "e8_onprem",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "test": "e9_external_egress",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "e9_onprem",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "test": "inherited_e9_downgrade",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "stale_policy",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "test": "unknown_target",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    }
+  ],
+  "audit_chain_valid_locally": true,
+  "audit_records": [
+    {
+      "schema_version": "camcp11.audit.v1",
+      "seq": 1,
+      "prior_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trace_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "principal_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "agent_ref": "Agent_123",
+      "policy_revision": 3,
+      "mcp_target_ref": "GithubMCP_123",
+      "action": "READ",
+      "decision": "OFFLINE_REVIEW_ONLY",
+      "effective_label": "E6",
+      "destination": "COMPANY_CLOUD",
+      "observed_epoch": 1800000000,
+      "event_sha256": "9706f7f29d13f5dd3ceed5f6905c688732e027480a6ee1789f341d3ed9a89a68"
+    },
+    {
+      "schema_version": "camcp11.audit.v1",
+      "seq": 2,
+      "prior_sha256": "9706f7f29d13f5dd3ceed5f6905c688732e027480a6ee1789f341d3ed9a89a68",
+      "trace_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "principal_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "agent_ref": "Agent_123",
+      "policy_revision": 3,
+      "mcp_target_ref": "GithubMCP_123",
+      "action": "TOOL_REVIEW",
+      "decision": "UNKNOWN",
+      "effective_label": "E6",
+      "destination": "COMPANY_CLOUD",
+      "observed_epoch": 1800000001,
+      "event_sha256": "b215c633ffadca9fbc16dc3e3f5f2823f296734db065f27f2e5ef2d9d326d623"
+    }
+  ],
+  "live_acceptance_completed": 0,
+  "external_services_contacted": false,
+  "jwt_signature_cryptographically_verified": false,
+  "cedar_service_called": false,
+  "egress_network_policy_tested": false,
+  "audit_cloud_immutability_verified": false,
+  "production_certified": false
+}

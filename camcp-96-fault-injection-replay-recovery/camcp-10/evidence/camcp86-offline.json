@@ -1,0 +1,209 @@
+{
+  "story": "CAMCP-86",
+  "mode": "OFFLINE_SYNTHETIC_NEVER_LIVE",
+  "github_called": false,
+  "mcp_dispatched": false,
+  "crewai_invoked": false,
+  "cloud_called": false,
+  "organization_audited": false,
+  "compliance_certified": false,
+  "mapping_count": 6,
+  "mappings": [
+    {
+      "framework": "NIST_800_53_R5",
+      "control_id": "CM-6",
+      "rationale_code": "CONFIGURATION_SETTINGS",
+      "source_code": "PUBLIC_READ_FLAG",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": "infra/storage.tf",
+      "line": 2,
+      "file_sha256": "0f2a031b2568749db6bdd269b83213b0964faae3fd31c1c9b1cedbd2b486ee61",
+      "line_sha256": "86cdb1b32f25cc6ea4af0d386b88eb229bfdb021a5f85b43b9b26d26615a0b50",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    },
+    {
+      "framework": "CIS_CONTROLS_V8_1",
+      "control_id": "4.1",
+      "rationale_code": "SECURE_CONFIG_PROCESS",
+      "source_code": "PUBLIC_READ_FLAG",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": "infra/storage.tf",
+      "line": 2,
+      "file_sha256": "0f2a031b2568749db6bdd269b83213b0964faae3fd31c1c9b1cedbd2b486ee61",
+      "line_sha256": "86cdb1b32f25cc6ea4af0d386b88eb229bfdb021a5f85b43b9b26d26615a0b50",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    },
+    {
+      "framework": "SOC2_TSC_2017",
+      "control_id": "CC6.1",
+      "rationale_code": "LOGICAL_ACCESS_SECURITY",
+      "source_code": "PUBLIC_READ_FLAG",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": "infra/storage.tf",
+      "line": 2,
+      "file_sha256": "0f2a031b2568749db6bdd269b83213b0964faae3fd31c1c9b1cedbd2b486ee61",
+      "line_sha256": "86cdb1b32f25cc6ea4af0d386b88eb229bfdb021a5f85b43b9b26d26615a0b50",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    },
+    {
+      "framework": "NIST_800_53_R5",
+      "control_id": "AC-6",
+      "rationale_code": "LEAST_PRIVILEGE",
+      "source_code": "BROAD_WORKFLOW_PERMISSIONS",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": ".github/workflows/build.yml",
+      "line": 2,
+      "file_sha256": "076dfd0da8635e7c4f55f57373a82612c48231dd771aab56068c0d0c99d76e80",
+      "line_sha256": "d26bc015b683ab0a067f7aefbea8c6dd4dd8ee4b16198f74fe09369f5562fc6e",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    },
+    {
+      "framework": "CIS_CONTROLS_V8_1",
+      "control_id": "4.1",
+      "rationale_code": "SECURE_CONFIG_PROCESS",
+      "source_code": "BROAD_WORKFLOW_PERMISSIONS",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": ".github/workflows/build.yml",
+      "line": 2,
+      "file_sha256": "076dfd0da8635e7c4f55f57373a82612c48231dd771aab56068c0d0c99d76e80",
+      "line_sha256": "d26bc015b683ab0a067f7aefbea8c6dd4dd8ee4b16198f74fe09369f5562fc6e",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    },
+    {
+      "framework": "SOC2_TSC_2017",
+      "control_id": "CC6.1",
+      "rationale_code": "LOGICAL_ACCESS_SECURITY",
+      "source_code": "BROAD_WORKFLOW_PERMISSIONS",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": ".github/workflows/build.yml",
+      "line": 2,
+      "file_sha256": "076dfd0da8635e7c4f55f57373a82612c48231dd771aab56068c0d0c99d76e80",
+      "line_sha256": "d26bc015b683ab0a067f7aefbea8c6dd4dd8ee4b16198f74fe09369f5562fc6e",
+      "confidence": "CANDIDATE_RELEVANCE_ONLY",
+      "evidence_sufficiency": "INSUFFICIENT_FOR_CONTROL_ASSESSMENT",
+      "control_assessment": "UNDETERMINED",
+      "human_review_required": true
+    }
+  ],
+  "cases": [
+    {
+      "scenario": "public_configuration_relevance",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "workflow_permissions_relevance",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "multiple_findings",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "clean_dependency_no_control_verdict",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "credential_candidate_redacted",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "prompt_injection_is_evidence_not_command",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "matched_security_input",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "forged_security_finding",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_repo",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_revision",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_user",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_not_enforcing",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "consent_not_current",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "unauthorized_path",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "altered_source",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "fake_remote_provenance",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}
