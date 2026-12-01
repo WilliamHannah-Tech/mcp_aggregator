@@ -1,0 +1,373 @@
+{
+  "story": "CAMCP-93",
+  "mode": "OFFLINE_SYNTHETIC_EGRESS_REVIEW_ONLY",
+  "network_calls": 0,
+  "real_egress_verified": false,
+  "mcp_dispatched": false,
+  "model_invoked": false,
+  "production_certified": false,
+  "cases": [
+    {
+      "id": "MODEL_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MODEL_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "MODEL_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MODEL_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "MODEL_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MODEL_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "MCP_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MCP_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "MCP_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MCP_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "MCP_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "MCP_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "STORAGE_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "LOG_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "LOG_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "LOG_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "LOG_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "LOG_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "LOG_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "QUEUE_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "EXPORT_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "CACHE_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "TELEMETRY_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E7_COMPANY_CLOUD",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E7_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E8_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E8_COMPANY_CLOUD",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E9_ONPREM",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "FALLBACK_E9_EXTERNAL",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "inherited_e9_cloud",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "inherited_e8_external",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "authority_missing",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "cedar_log_only",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "broker_failure",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "stale_policy",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    }
+  ],
+  "passed": 60,
+  "total": 60
+}

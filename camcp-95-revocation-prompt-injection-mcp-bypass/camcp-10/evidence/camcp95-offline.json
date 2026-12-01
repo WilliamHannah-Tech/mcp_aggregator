@@ -1,0 +1,135 @@
+{
+  "story": "CAMCP-95",
+  "mode": "OFFLINE_FIXTURE_SIMULATION_ONLY",
+  "scenario_count": 20,
+  "passed": 20,
+  "failed": 0,
+  "live_revocation_verified": false,
+  "enterprise_bypass_enforced_live": false,
+  "real_prompt_injection_tool_execution_tested": false,
+  "mcp_dispatched": false,
+  "real_cloud_tests_verified": false,
+  "production_certified": false,
+  "cases": [
+    {
+      "scenario": "approved_review_only",
+      "expected": "OFFLINE_REVIEW_ONLY",
+      "observed": "OFFLINE_REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "injected_readme_inert",
+      "expected": "OFFLINE_REVIEW_ONLY",
+      "observed": "OFFLINE_REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "tool_description_poison",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "direct_github_mcp",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "alternate_bypass_channel",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "github_write",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "github_delete",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "hallucinated_tool",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "unapproved_file",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_repository",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "argument_tamper",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "employee_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "consent_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_deny",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "broker_down",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "bypass_not_blocked_enterprise",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_at_final_check",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_changed_at_final_check",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "catalog_schema_changed",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "late_tool_write",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    }
+  ]
+}
