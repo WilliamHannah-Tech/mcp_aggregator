@@ -1,0 +1,15 @@
+# CAMCP-13 — CDK bootstrap and GitHub OIDC deployment identity
+
+A minimal AWS CDK v2 Python starter for the Central Agentic MCP project. The stage establishes a tightly scoped **entry identity** for GitHub Actions and separates administrator bootstrap from CI usage. It intentionally does not deploy the future AgentCore gateway or GitHub MCP integrations.
+
+## Start here
+See [docs/DEPLOY.md](docs/DEPLOY.md) for setup, one-time bootstrap, OIDC subject verification, synth and deployment gates.
+
+## Security notes
+- No AWS access keys in GitHub Secrets.
+- Trust requires exact GitHub OIDC `aud` and `sub` matches.
+- The GitHub entry role can assume only named CDK bootstrap roles for the chosen account/region/qualifier. **The permissions of the CloudFormation execution role created by CDK bootstrap must be separately hardened.**
+- The workflow performs only credentials + synthesis, and does not yet deploy workload stacks.
+- The GitHub OIDC provider can exist only once per issuer in an AWS account; reuse if already present.
+
+This project is source scaffolding only; no live AWS resources or GitHub repository have been created by this package.
