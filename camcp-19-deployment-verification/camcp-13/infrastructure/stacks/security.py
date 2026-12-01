@@ -63,6 +63,11 @@ class SecurityStack(Stack):
             )],
             actions=crypto_actions, resources=["*"], conditions=context,
         ))
+        # The key policy above names the crypto-smoke role by literal ARN. KMS
+        # validates that the principal exists when the key is created, so the
+        # role resource must be created first. Depend on the CfnRole only (not
+        # the role's default policy, which references key_arn) to avoid a cycle.
+        key.node.add_dependency(crypto_role.node.default_child)
 
         lamb.Function(
             self, "CryptoSmokeFunction", function_name="camcp-dev-crypto-smoke",

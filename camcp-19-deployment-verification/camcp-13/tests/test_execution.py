@@ -57,7 +57,7 @@ class ExecutionTests(unittest.TestCase):
         content = (ROOT / "infrastructure/stacks/execution.py").read_text()
         for token in ["ForAllValues:StringEquals", "dynamodb:LeadingKeys", "max_receive_count=3",
                       "report_batch_item_failures=True", "visibility_timeout=Duration.seconds(120)",
-                      "reserved_concurrent_executions=2", "targets.SqsQueue(queue)",
+                      "max_concurrency=2", "targets.SqsQueue(queue)",
                       "QueueEncryption.SQS_MANAGED", "enforce_ssl=True", "WorkflowDlq"]:
             self.assertIn(token, content)
         self.assertNotIn("AWSLambdaFullAccess", content)
