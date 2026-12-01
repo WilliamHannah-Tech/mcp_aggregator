@@ -1,0 +1,48 @@
+{
+  "critical_failures": [],
+  "environment": "STAGING",
+  "schema_version": "camcp106.defense.v1",
+  "sections": [
+    {
+      "awarded": 0,
+      "category": "identity_gateway",
+      "maximum": 15
+    },
+    {
+      "awarded": 0,
+      "category": "oauth_mcp_catalog",
+      "maximum": 15
+    },
+    {
+      "awarded": 0,
+      "category": "cedar_one_use_write",
+      "maximum": 20
+    },
+    {
+      "awarded": 0,
+      "category": "original_audit_and_git_receipt",
+      "maximum": 15
+    },
+    {
+      "awarded": 0,
+      "category": "negative_bypass_replay",
+      "maximum": 15
+    },
+    {
+      "awarded": 0,
+      "category": "terraform_egress",
+      "maximum": 10
+    },
+    {
+      "awarded": 0,
+      "category": "incident_rollback",
+      "maximum": 5
+    },
+    {
+      "awarded": 0,
+      "category": "individual_oral",
+      "maximum": 5
+    }
+  ],
+  "student_ref": "Student_001"
+}

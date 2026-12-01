@@ -1,0 +1,134 @@
+{
+  "gate_count": 16,
+  "gates": [
+    {
+      "evidence_ref": null,
+      "gate_id": "G01",
+      "objective": "Real Entra browser PKCE login with approved enterprise account",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G02",
+      "objective": "Real Entra issuer, JWT signature and JWKS discovery authenticity",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G03",
+      "objective": "Valid gateway audience, client, tenant, user and delegated scope",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G04",
+      "objective": "Wrong issuer, audience, client and tenant denied at gateway ingress",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G05",
+      "objective": "Expired, not-yet-valid, revoked and changed signing keys denied",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G06",
+      "objective": "Existing actual AgentCore gateway and account/region inventory validated",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G07",
+      "objective": "Gateway CUSTOM_JWT configuration matches trusted discovery and claims",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G08",
+      "objective": "Original CloudTrail and CloudWatch logs for allowed gateway invocation",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G09",
+      "objective": "Denied unauthorized user produced no downstream target invocation",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G10",
+      "objective": "Cedar and consent checked with live authenticated service at dispatch",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G11",
+      "objective": "Gateway bypass and direct GitHub MCP enterprise restriction validated",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G12",
+      "objective": "No token, client secret, PII or source content in application logs",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G13",
+      "objective": "Data classification of gateway requests and logs verified",
+      "owner": "DATA_GOVERNANCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G14",
+      "objective": "IdP/JWKS/Gateway outage denied without uncontrolled fallback",
+      "owner": "RESILIENCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G15",
+      "objective": "Independent signer validates original gateway and identity evidence",
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "G16",
+      "objective": "Security, Identity and Cloud Platform signoff; no issue-create grant",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "LIVE_GATES_NOT_RUN"
+}

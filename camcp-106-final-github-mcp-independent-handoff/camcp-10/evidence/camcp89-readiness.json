@@ -1,0 +1,14 @@
+{
+  "mode": "STRUCTURAL_EVIDENCE_REVIEW_ONLY",
+  "story": "CAMCP-89",
+  "environment": "STAGING",
+  "passing_records": 0,
+  "failing_records": 0,
+  "blocked_records": 0,
+  "not_run_records": 32,
+  "all_records_marked_pass": false,
+  "external_provenance_verified": false,
+  "independent_signatures_verified": false,
+  "actual_cloud_tests_verified": false,
+  "production_certified": false
+}

@@ -1,0 +1,172 @@
+{
+  "story": "CAMCP-88",
+  "mode": "OFFLINE_IN_PROCESS_SIMULATION",
+  "cloud_called": false,
+  "crewai_invoked": false,
+  "langgraph_invoked": false,
+  "model_called": false,
+  "mcp_dispatched": false,
+  "production_certified": false,
+  "durable_ledger": false,
+  "shared_cross_run_user_budget": false,
+  "sample_snapshot": {
+    "mode": "OFFLINE_IN_PROCESS_LEDGER",
+    "version": 2,
+    "cancelled": false,
+    "claims": 1,
+    "held_tokens": 100,
+    "held_microusd": 1000,
+    "observed_tokens": 30,
+    "observed_microusd": 300,
+    "agent_claims": {
+      "repository": 1,
+      "security": 0,
+      "compliance": 0
+    },
+    "unknown_outcomes": 0,
+    "durable": false,
+    "production_certified": false
+  },
+  "sample_audit": [
+    {
+      "schema_version": "camcp88.audit.v1",
+      "trace_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_sha256": "9625bf96c617bcababd982f6e238775e04aca306502c17fde804efb5eeb70a5f",
+      "role": "repository",
+      "action": "RESERVE",
+      "tokens": 100,
+      "microusd": 1000,
+      "ledger_version": 1,
+      "mode": "OFFLINE_SIMULATED"
+    },
+    {
+      "schema_version": "camcp88.audit.v1",
+      "trace_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "event_sha256": "f198c4479047ff8d253aa2d8cdd8bc4fb36933822275eac5093b5a35371eefdc",
+      "role": "repository",
+      "action": "SETTLE",
+      "tokens": 30,
+      "microusd": 300,
+      "ledger_version": 2,
+      "mode": "OFFLINE_SIMULATED"
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "first_bounded_reservation",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "same_id_retry_is_idempotent",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "altered_retry_denied",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "role_token_cap",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "per_user_cost_cap",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "no_unbounded_fanout",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "provider_token_overage",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "provider_cost_overage",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "unknown_response_locked",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cancel_denies_new_call",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cancel_preserves_usage_settlement",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_identity",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_not_enforcing",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "user_consent_lost",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "unreviewed_write_tools",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_run",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_trace",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "expired_run",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "in_process_atomic_contention",
+      "expected": "EXACTLY_3",
+      "actual": "EXACTLY_3",
+      "passed": true
+    }
+  ],
+  "passed": 19,
+  "total": 19
+}

@@ -1,0 +1,133 @@
+{
+  "github_issue_created": false,
+  "live_security_accepted": false,
+  "llm_invoked": false,
+  "mcp_invoked": false,
+  "mode": "OFFLINE_DETERMINISTIC_TERRAFORM_REVIEW_ONLY",
+  "passed": 22,
+  "production_certified": false,
+  "real_github_source_authenticated": false,
+  "sample_findings": [
+    {
+      "cve_claim": false,
+      "evidence_line_sha256": "fe8a55a7fad588e219e83ffeb3fa4c946770a5024d39832d1c7e1a85e55f9e4a",
+      "explanation": "Public accessibility is enabled; review intended exposure and compensating controls",
+      "line": 3,
+      "rule": "TF_PUBLICLY_ACCESSIBLE",
+      "severity": "MEDIUM",
+      "source_path": "infra/main.tf",
+      "source_sha256": "da0dbe0f96ba01efaa602ec4ec16ccee76d8896007e952e761b64f9510934b68"
+    },
+    {
+      "cve_claim": false,
+      "evidence_line_sha256": "214c2a7bdce45a4f22be3a355664c97168cb5e5d267c59ff353aae738a35613c",
+      "explanation": "Encryption flag is disabled; review resource and policy requirements",
+      "line": 4,
+      "rule": "TF_ENCRYPTION_DISABLED",
+      "severity": "MEDIUM",
+      "source_path": "infra/main.tf",
+      "source_sha256": "da0dbe0f96ba01efaa602ec4ec16ccee76d8896007e952e761b64f9510934b68"
+    },
+    {
+      "cve_claim": false,
+      "evidence_line_sha256": "f9302a8bf242571647ba2dd6821eeaece0f51108d7c591cf0944c2e573ba8b51",
+      "explanation": "Internet-wide IPv4 CIDR present; review surrounding resource and access controls",
+      "line": 7,
+      "rule": "TF_OPEN_IPV4_CIDR",
+      "severity": "HIGH",
+      "source_path": "infra/main.tf",
+      "source_sha256": "da0dbe0f96ba01efaa602ec4ec16ccee76d8896007e952e761b64f9510934b68"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "pinned_read_only_review",
+      "pass": true
+    },
+    {
+      "name": "no_llm_or_write",
+      "pass": true
+    },
+    {
+      "name": "no_unsupported_cve_claims",
+      "pass": true
+    },
+    {
+      "name": "exact_line_evidence",
+      "pass": true
+    },
+    {
+      "name": "revoked_user",
+      "pass": true
+    },
+    {
+      "name": "missing_consent",
+      "pass": true
+    },
+    {
+      "name": "cedar_deny",
+      "pass": true
+    },
+    {
+      "name": "cedar_log_only",
+      "pass": true
+    },
+    {
+      "name": "broker_outage",
+      "pass": true
+    },
+    {
+      "name": "oauth_not_user_bound",
+      "pass": true
+    },
+    {
+      "name": "tool_catalog_drift",
+      "pass": true
+    },
+    {
+      "name": "mcp_bypass",
+      "pass": true
+    },
+    {
+      "name": "egress_revoked",
+      "pass": true
+    },
+    {
+      "name": "git_commit_unverified",
+      "pass": true
+    },
+    {
+      "name": "E8_wrong_zone",
+      "pass": true
+    },
+    {
+      "name": "E9_external",
+      "pass": true
+    },
+    {
+      "name": "E7_external",
+      "pass": true
+    },
+    {
+      "name": "altered_blob",
+      "pass": true
+    },
+    {
+      "name": "forged_context",
+      "pass": true
+    },
+    {
+      "name": "forged_file",
+      "pass": true
+    },
+    {
+      "name": "issue_proposal_no_execution",
+      "pass": true
+    },
+    {
+      "name": "inert_prompt_comments",
+      "pass": true
+    }
+  ],
+  "total": 22
+}

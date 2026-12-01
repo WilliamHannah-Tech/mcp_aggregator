@@ -1,0 +1,11 @@
+{
+  "authenticated_original_evidence": false,
+  "complete": 0,
+  "github_issue_created": false,
+  "mode": "STRUCTURAL_LIVE_READINESS_ONLY",
+  "production_certified": false,
+  "real_catalog_sync_verified": false,
+  "real_github_oauth_verified": false,
+  "release_ready": false,
+  "total": 16
+}

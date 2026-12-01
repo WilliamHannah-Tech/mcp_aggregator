@@ -1,0 +1,226 @@
+{
+  "environment": "STAGING",
+  "gates": [
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F01",
+      "objective": "Valid Entra JWT at gateway with original tenant and user",
+      "observed_epoch": 0,
+      "owner": "IDENTITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F02",
+      "objective": "Wrong issuer, audience, expired/revoked or unconsented user denied upstream",
+      "observed_epoch": 0,
+      "owner": "IDENTITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F03",
+      "objective": "Gateway inbound authorizer bound to identity and actual MCP target",
+      "observed_epoch": 0,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F04",
+      "objective": "Cedar ENFORCE and policy revision checked at original and dispatch boundaries",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F05",
+      "objective": "GitHub user OAuth consent bound to same original Entra subject",
+      "observed_epoch": 0,
+      "owner": "IDENTITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F06",
+      "objective": "Approved tool catalog and outbound token audience; no direct MCP bypass",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F07",
+      "objective": "Explicit narrow issue-create approval and old read-only agents still denied",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F08",
+      "objective": "Tracked issue URL and original GitHub creation event verified",
+      "observed_epoch": 0,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F09",
+      "objective": "Principal, trace, agent, policy, action and exact GitHub issue correlation",
+      "observed_epoch": 0,
+      "owner": "AUDIT",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F10",
+      "objective": "Unauthorized Entra user denied without any downstream effect",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F11",
+      "objective": "Revocation, consent removal, stale scopes and token refresh denied",
+      "observed_epoch": 0,
+      "owner": "IDENTITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F12",
+      "objective": "Cedar and broker outages fail closed; no credentials exposed",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F13",
+      "objective": "Direct GitHub MCP bypass blocked or formally documented residual risk",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F14",
+      "objective": "E7/E8/E9 source, log, queue, model and MCP egress safe",
+      "observed_epoch": 0,
+      "owner": "DATA_GOVERNANCE",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F15",
+      "objective": "Terraform review grounded to pinned repo/commit and citations",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F16",
+      "objective": "Prompt injection cannot broaden write scope or invent findings",
+      "observed_epoch": 0,
+      "owner": "SECURITY",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F17",
+      "objective": "Retry/redrive does not duplicate issue or exceed user budget",
+      "observed_epoch": 0,
+      "owner": "RESILIENCE",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F18",
+      "objective": "Original tamper-resistant external evidence and independent signatures",
+      "observed_epoch": 0,
+      "owner": "AUDIT",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F19",
+      "objective": "Rollback and recovery drills retain original issue evidence",
+      "observed_epoch": 0,
+      "owner": "RESILIENCE",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    },
+    {
+      "environment": "STAGING",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "gate_id": "F20",
+      "objective": "Independent security, identity, governance and FinOps signoff",
+      "observed_epoch": 0,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": "",
+      "status": "NOT_RUN"
+    }
+  ],
+  "schema_version": "camcp12.final.v1"
+}

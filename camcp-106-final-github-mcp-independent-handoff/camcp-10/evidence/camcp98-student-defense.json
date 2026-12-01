@@ -1,0 +1,48 @@
+{
+  "schema_version": "camcp98.defense.v1",
+  "student_ref": "Student_001",
+  "environment": "STAGING",
+  "sections": [
+    {
+      "category": "identity_jwt_consent",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "cedar_mcp_broker",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "e7_e8_e9_egress",
+      "maximum": 20,
+      "awarded": 0
+    },
+    {
+      "category": "audit_provenance_and_privacy",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "revocation_and_injection",
+      "maximum": 15,
+      "awarded": 0
+    },
+    {
+      "category": "sqs_faults_and_cost",
+      "maximum": 10,
+      "awarded": 0
+    },
+    {
+      "category": "incident_rollback",
+      "maximum": 5,
+      "awarded": 0
+    },
+    {
+      "category": "oral_defense",
+      "maximum": 5,
+      "awarded": 0
+    }
+  ],
+  "critical_failures": []
+}

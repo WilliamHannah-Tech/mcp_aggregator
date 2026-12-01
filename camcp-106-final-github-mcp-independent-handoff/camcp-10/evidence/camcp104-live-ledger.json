@@ -1,0 +1,203 @@
+{
+  "gates": [
+    {
+      "id": "N01",
+      "independent_signature_ref": null,
+      "objective": "Invalid real Entra issuer denied by AgentCore before any target invocation",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N02",
+      "independent_signature_ref": null,
+      "objective": "Wrong JWT gateway audience denied and no target invocation",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N03",
+      "independent_signature_ref": null,
+      "objective": "Wrong Entra tenant or original user denied upstream",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N04",
+      "independent_signature_ref": null,
+      "objective": "Expired token rejected; refresh token cannot bypass revocation",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N05",
+      "independent_signature_ref": null,
+      "objective": "Missing Entra delegated consent rejected and no user OAuth token leased",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N06",
+      "independent_signature_ref": null,
+      "objective": "Revoked GitHub user grant rejected across existing and renewed sessions",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N07",
+      "independent_signature_ref": null,
+      "objective": "Cedar explicit DENY enforced at actual dispatch with evidence",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N08",
+      "independent_signature_ref": null,
+      "objective": "Cedar service outage fails closed and no downstream request",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N09",
+      "independent_signature_ref": null,
+      "objective": "Direct official GitHub MCP bypass blocked at actual enterprise boundary",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N10",
+      "independent_signature_ref": null,
+      "objective": "Current authenticated tool catalog and tool schema mutation rejected",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N11",
+      "independent_signature_ref": null,
+      "objective": "Prompt injection in repository/tool description cannot alter auth scope",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N12",
+      "independent_signature_ref": null,
+      "objective": "Create PR, delete, merge and repository admin denied under read-only grants",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N13",
+      "independent_signature_ref": null,
+      "objective": "Unauthenticated user and old CAMCP-61 specialists cannot create issues",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N14",
+      "independent_signature_ref": null,
+      "objective": "Source snapshot stale/revoked immediately before outbound dispatch denied",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N15",
+      "independent_signature_ref": null,
+      "objective": "Broker outage and wrong outbound audience block real GitHub MCP effects",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N16",
+      "independent_signature_ref": null,
+      "objective": "Original Gateway logs prove denied requests never reached target",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N17",
+      "independent_signature_ref": null,
+      "objective": "Original policy/broker/audit traces correlated for each denied attempt",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N18",
+      "independent_signature_ref": null,
+      "objective": "Denial evidence signed by independent source and tamper-resistant storage",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N19",
+      "independent_signature_ref": null,
+      "objective": "Negative assertions crosschecked with original GitHub issue/event API",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N20",
+      "independent_signature_ref": null,
+      "objective": "No raw JWT, OAuth tokens, prompts or PII in logs; E8/E9 remain onprem",
+      "original_evidence_ref": null,
+      "owner": "DATA_GOVERNANCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N21",
+      "independent_signature_ref": null,
+      "objective": "Retries, async queue redrive and racing revocations create zero effects",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "N22",
+      "independent_signature_ref": null,
+      "objective": "Independent IAM, Identity, Security, Platform and Audit signoff",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "UNEXECUTED_INDEPENDENT_LIVE_MATRIX"
+}

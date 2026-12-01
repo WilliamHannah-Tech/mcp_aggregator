@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "pass": true,
+      "scenario": "all_28_not_run"
+    },
+    {
+      "pass": true,
+      "scenario": "prior_32_retained"
+    },
+    {
+      "pass": true,
+      "scenario": "operator_24_retained"
+    },
+    {
+      "pass": true,
+      "scenario": "release_hold"
+    },
+    {
+      "pass": true,
+      "scenario": "no_github_issue"
+    },
+    {
+      "pass": true,
+      "scenario": "no_cloud_auth"
+    },
+    {
+      "pass": true,
+      "scenario": "no_original_signatures"
+    },
+    {
+      "pass": true,
+      "scenario": "no_cloud_immutability"
+    },
+    {
+      "pass": true,
+      "scenario": "no_enterprise_bypass"
+    },
+    {
+      "pass": true,
+      "scenario": "no_cross_worker_claim"
+    },
+    {
+      "pass": true,
+      "scenario": "initial_zero_student_points"
+    },
+    {
+      "pass": true,
+      "scenario": "not_academic_pass"
+    },
+    {
+      "pass": true,
+      "scenario": "ten_release_blockers"
+    },
+    {
+      "pass": true,
+      "scenario": "perfect_grade_not_cloud_proof"
+    },
+    {
+      "pass": true,
+      "scenario": "critical_grade_override"
+    },
+    {
+      "pass": true,
+      "scenario": "gate_owner_substitution"
+    },
+    {
+      "pass": true,
+      "scenario": "gate_story_substitution"
+    },
+    {
+      "pass": true,
+      "scenario": "gate_objective_substitution"
+    },
+    {
+      "pass": true,
+      "scenario": "gate_reorder"
+    },
+    {
+      "pass": true,
+      "scenario": "gate_missing"
+    },
+    {
+      "pass": true,
+      "scenario": "hidden_extra_permission"
+    },
+    {
+      "pass": true,
+      "scenario": "cross_environment_rejected"
+    },
+    {
+      "pass": true,
+      "scenario": "operator_forgery_rejected"
+    },
+    {
+      "pass": true,
+      "scenario": "all_self_reported_pass_not_live"
+    },
+    {
+      "pass": true,
+      "scenario": "fake_github_issue_not_authenticated"
+    },
+    {
+      "pass": true,
+      "scenario": "missing_original_evidence_still_28"
+    }
+  ],
+  "github_issue_created": false,
+  "independent_evidence_authenticated": false,
+  "mode": "CAMCP106_SYNTHETIC_NO_NETWORK",
+  "passed": 26,
+  "production_certified": false,
+  "real_cloud_test_executed": false,
+  "total": 26
+}
