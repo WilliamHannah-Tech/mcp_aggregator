@@ -1,0 +1,248 @@
+# CAMCP-13 — CDK bootstrap and GitHub OIDC deployment identity
+
+A minimal AWS CDK v2 Python starter for the Central Agentic MCP project. The stage establishes a tightly scoped **entry identity** for GitHub Actions and separates administrator bootstrap from CI usage. It intentionally does not deploy the future AgentCore gateway or GitHub MCP integrations.
+
+## Start here
+See [docs/DEPLOY.md](docs/DEPLOY.md) for setup, one-time bootstrap, OIDC subject verification, synth and deployment gates.
+
+## Security notes
+- No AWS access keys in GitHub Secrets.
+- Trust requires exact GitHub OIDC `aud` and `sub` matches.
+- The GitHub entry role can assume only named CDK bootstrap roles for the chosen account/region/qualifier. **The permissions of the CloudFormation execution role created by CDK bootstrap must be separately hardened.**
+- The workflow performs only credentials + synthesis, and does not yet deploy workload stacks.
+- The GitHub OIDC provider can exist only once per issuer in an AWS account; reuse if already present.
+
+This project is source scaffolding only; no live AWS resources or GitHub repository have been created by this package.
+
+
+## CAMCP-14 — IAM / KMS security baseline
+
+The `CAMCP-Security-Dev` stack now defines retained KMS key `alias/camcp-dev-data`, distinct execution roles for identity/policy/connector/audit/smoke, and a minimal Lambda KMS crypto round-trip using a required encryption context. See [docs/CAMCP-14.md](docs/CAMCP-14.md). Synthesize independently using `-c target=security` (GitHub OIDC subject not needed to synth this stack).
+
+## CAMCP-15 — DynamoDB and S3 data foundation
+
+`CAMCP-Data-Dev` creates four encrypted, on-demand DynamoDB tables (with PITR and TTL where appropriate), two private versioned SSE-KMS S3 buckets and a separate retained storage KMS key. All data resources default to retention rather than deletion. No runtime role is granted application data access yet. See [docs/CAMCP-15.md](docs/CAMCP-15.md).
+
+```bash
+cdk synth CAMCP-Data-Dev -c target=data -c account=123456789012 -c region=us-east-1
+```
+
+## CAMCP-16: observability and cost guardrails
+
+Added `CAMCP-Observability-Dev` with CloudTrail management audit,
+CloudWatch policy metric filters/alarms, SNS notifications, optional AWS Budgets,
+and an application JSON redaction helper. See `docs/CAMCP-16.md`.
+
+This stack does not create a budget without an explicit notification email and
+has not been deployed or synthesized in the authoring environment.
+
+## CAMCP-17 — execution foundation
+
+Stage 17 extends the cumulative project with `CAMCP-Execution-Dev`: a health Lambda with read-only demo-tenant configuration access and an EventBridge/SQS workflow worker with bounded retries, per-record failure reporting, a DLQ and a CloudWatch alarm. See [`docs/CAMCP-17.md`](docs/CAMCP-17.md) for commands and the **no-live-deployment** qualification. `-c target=execution` selects the new stack. Deploy data and observability stacks first.
+
+
+## CAMCP-18 optional networking
+
+`cdk synth CAMCP-Network-Dev -c target=network -c account=123456789012 -c region=us-east-1` creates an **optional** isolated VPC networking scaffold with zero NAT gateways. It is intentionally excluded from the default `target=all`. See `docs/CAMCP-18.md` for private AgentCore MCP connectivity, supported patterns, and required security gates.
+
+## CAMCP-19: deployment verification gate
+
+See [`docs/CAMCP-19.md`](docs/CAMCP-19.md) and [`docs/CAMCP-19-ACCEPTANCE.md`](docs/CAMCP-19-ACCEPTANCE.md).
+
+The stdlib-only `scripts/camcp_gate.py` supports `preflight`, `plan`, and read-only `verify` modes. It never deploys or destroys infrastructure. `plan` creates an explicit synth/diff/deploy command sequence and excludes the optional network stack unless requested. `verify` stops if the connected AWS account does not match the requested account. Full live verification and negative access tests remain operator-run acceptance steps.
+
+
+## CAMCP-2: Entra identity blueprints
+See `docs/CAMCP-2.md`, `src/identity/`, `config/entra.example.json`, and `scripts/render_entra_authorizer.py`. Identity blueprint only: no Entra or AgentCore changes are performed by this package.
+
+## CAMCP-21 — Entra application roles
+
+Use `docs/CAMCP-21.md` for safe role registration, Enterprise Application assignment-required settings, verified test-user assignments, and rollback. Entry point: `python -m scripts.manage_entra_roles`. This does not change the tenant unless `--mode apply-roles` or `--mode assign` and the explicit confirmation are supplied.
+
+## CAMCP-22 — PKCE Test Client
+
+- `scripts/register_test_client.py` creates/verifies a separate single-tenant public Entra client with `http://localhost` callback and delegated `MCP.Access` permission; default is an offline plan, mutating mode requires explicit confirmation.
+- `scripts/test_pkce_login.py` uses MSAL Python's built-in authorization-code + PKCE flow without persisting bearer tokens. Token-claim output is diagnostic/unverified only; final authorization belongs to AgentCore.
+- `docs/CAMCP-22.md` contains the operator instructions and negative-test gates.
+
+## CAMCP-23 — Entra inbound JWT authorizer
+
+Optional target `gateway-auth` provisions a **target-free** AgentCore Gateway with Entra v2 tenant discovery, exact Gateway API audience and MCP.Access scope. See `docs/CAMCP-23.md`. This does not provide application-role enforcement, downstream OAuth, or MCP tool grants.
+
+## CAMCP-24 — Verified Entra principal & allowlist
+
+`src/identity/verified_principal.py` verifies an Entra v2 RS256 access JWT using tenant-pinned Microsoft JWKS and requires exact tenant, API audience, caller `azp`, delegated scope, app role and user object ID. No token/secret is stored in the result. See `docs/CAMCP-24.md`. **Library only:** AgentCore does not enforce CAMCP-24 until it is installed in a trusted interceptor or authorization adapter in a future integration gate. No real MCP targets should be attached before this is wired and live-tested.
+
+## CAMCP-25 — Entitlement freshness and revocation
+
+`src/identity/entitlement_freshness.py` intersects signed CAMCP-24 JWT roles with current trusted Microsoft Graph app-role assignments, checks a strongly consistent emergency revocation source on every call, and bypasses the 30-second default role cache for sensitive operations. It is **library only**, and does not install Graph credentials, a DynamoDB adapter, an AgentCore interceptor, or an MCP target policy. See `docs/CAMCP-25.md` for integration gates and the nuanced distinction between 30-second cache TTL and unbounded Graph propagation latency.
+
+## CAMCP-26 — Identity security acceptance and CAMCP-3 handoff
+
+`python -m scripts.camcp26_acceptance --out evidence/camcp26-offline.json` runs ephemeral synthetic signed-JWT identity/freshness/revocation scenarios and writes a sanitized offline-only report. See `docs/CAMCP-26.md` and `docs/CAMCP-26-ACCEPTANCE.md` for live Gate G01–G18, async replay trust boundaries, required security reviews, and target-free CAMCP-3 handoff. **No real Entra or Gateway enforcement is installed by this script.**
+
+
+## CAMCP-3 Gateway teaching epic
+See `docs/CAMCP-3.md`. Optional target-free demo stack: `-c target=gateway-demo`. No GatewayTarget connected or production authorization enabled.
+
+### CAMCP-27 — target-free Gateway live-validation lab
+
+Use `scripts/camcp27_gateway_gate.py` for offline plan generation and guarded read-only AWS Gateway verification, with strict account, OIDC and zero-target checks. `docs/CAMCP-27.md` provides Gates 01–07 and negative HTTP probes. This stage does not attach a target or deploy the CAMCP-24/25 interceptor; no tool invocation is authorized yet.
+
+## CAMCP-28 — Secure demo Lambda tools
+
+`python -m scripts.camcp28_tools_gate --mode offline --out evidence/camcp28-offline.json` checks a synthetic AgentCore Lambda context and two read-only tools. The production handler reads the qualified tool name from **Lambda context metadata**, not event arguments. `-c target=gateway-demo` deploys only the isolated Lambda with CloudWatch-only IAM and a 30-day log group. **No GatewayTarget or invocation permission is added.** See `docs/CAMCP-28.md` for security, deployment, read-only verification and live negative IAM gates. Source/unit success is not live AWS acceptance.
+
+
+### CAMCP-29: Mandatory Entra request interceptor (discovery-only)
+
+See `docs/CAMCP-29.md`. Opt in on the **existing** `CAMCP-GatewayAuth-Dev` stack with
+`-c enable_interceptor=true -c approved_clients=TEST_CLIENT_GUID`. Build the Linux
+Lambda artifact first with `python -m scripts.build_camcp29_asset`. Do not attach
+targets. Current interceptor deliberately denies all `tools/call` operations.
+
+
+## CAMCP-30 — Live role freshness and emergency deny
+See `docs/CAMCP-30.md`. Run tests before deploying. Do not attach any MCP target yet.
+
+
+## CAMCP-31 — Gated MCP Lambda target
+
+See `docs/CAMCP-31.md`. The target is **opt-in** (`attach_demo_target=true` with all interceptor/freshness switches) and `tools/call` is still denied. No claim of live AWS verification.
+
+### CAMCP-32 — Demo MCP tool-level authorization and audit
+
+`docs/CAMCP-32.md` describes the strict per-tool role matrix, mandatory live entitlement checks, default-off CDK switch, sanitized CloudWatch denial metric and seven deployment/verification gates. Run `python -m scripts.camcp32_acceptance` for explicitly offline simulation; do not call a secure production deployment complete until CAMCP-33 live tests succeed.
+
+### CAMCP-33 — Gateway security and resilience acceptance
+- `python -m scripts.camcp33_acceptance --mode offline --out evidence/camcp33-offline.json` runs safe simulated checks.
+- `--mode inspect` checks AWS Gateway metadata read-only with exact account matching.
+- `--mode probe` verifies no-token/malformed-token HTTP failures; `--token-stdin --execute-demo-tools` expressly permits just two demo tool calls with an approved live access token, never saving token or response bodies.
+- See `docs/CAMCP-33.md` for 18 live acceptance cases, security gates, operator review and CAMCP-34 handoff. **No live AWS or Entra verification is implied by local tests.**
+
+
+### CAMCP-34 — Enterprise operator manual & student architecture defense
+
+Read `docs/CAMCP-34.md` (end-to-end operator/runbook), `docs/CAMCP-34-EVIDENCE.md` (live gate checklist), `docs/CAMCP-34-STUDENT-DEFENSE.md` (100-point rubric and exam), and `docs/CAMCP-34-HANDOFF.md` (CAMCP-4/5/7/8 integration boundaries). `python -m scripts.camcp34_defense --mode template --out evidence/camcp34-review.json` creates an explicitly NOT_RUN evidence template. `--mode review --manifest evidence/camcp34-review.json` checks a completed manifest for completeness; it **does not verify AWS or attest that the tests happened**. No live AWS or Entra tests were conducted during creation.
+
+
+## CAMCP-4 — Agent II deterministic policy foundation
+
+`src/agent_ii/` contains the canonical routing enums, strict immutable Pydantic v2 requests/policy/decision contracts and a deny-by-default local reference evaluator. Run `python -m scripts.camcp4_policy_demo --out evidence/camcp4-offline.json` and read `docs/CAMCP-4.md`, `docs/CAMCP-4-TEST-MATRIX.md`. Data classifications E7 company-managed and E8/E9 on-prem only. **Source-only: no Cedar deployment, model access, Gateway policy engine or data egress enforcement.**
+
+## CAMCP-35 — Versioned Agent II policy contracts
+
+`src/agent_ii/contract_boundary.py` introduces a strict untrusted MCP intent, trusted CAMCP-25 entitlement and classification binding, immutable-by-value policy snapshot, versioned nonsecret decision wire, and deterministic canonical policy digest. `python -m scripts.camcp35_contracts --out evidence/camcp35-schema.json` exports schema metadata in **OFFLINE_SCHEMA_ONLY** mode. See [`docs/CAMCP-35.md`](docs/CAMCP-35.md) for seven student gates and limitations: no live classification, Gateway/Cedar or async IAM enforcement exists yet.
+
+### CAMCP-36 — Trusted classification and data lineage
+
+See `docs/CAMCP-36.md` for seven gates. `src/agent_ii/classification.py` provides a fail-closed source resolver, multi-parent maximum E1–E9 inheritance, revision-aware lineage fingerprint and trusted catalog adapter protocol. It is **not yet connected to an authenticated catalog**. Run the synthetic offline demonstration:
+
+```bash
+python -m scripts.camcp36_classification_demo --out evidence/camcp36-offline.json
+```
+
+### CAMCP-37 — Organization/tenant/role/capability intersection
+
+`src/agent_ii/intersection.py` composes authenticated identity, current role entitlement, CAMCP-36 lineage, approved organization policy, tenant restrictions and trusted provider inventory. Local demonstrator: `python -m scripts.camcp37_intersection_demo --out evidence/camcp37-offline.json`. See `docs/CAMCP-37.md`. This code is **not** attached to Gateway/Cedar or async workers and does **not** authorize execution by itself.
+
+### CAMCP-38 — Deterministic inference routing and fallback
+
+`src/agent_ii/routing.py` adds a trusted-provider-health-aware, fail-closed reference route planner. The only available candidates satisfy organization, tenant, classification, user preference, inventory availability and healthy status. Explicit `NEXT_VIABLE` permits bounded policy-safe reevaluation after server-observed failures; `NONE` denies retries. The planner never invokes models and isn't attached to Gateway/Cedar/async workers. Run `python -m scripts.camcp38_routing_demo --out evidence/camcp38-offline.json`. Seven training gates and live security blockers are in `docs/CAMCP-38.md`.
+
+### CAMCP-39 — Verified obligation enforcement (offline reference)
+
+`src/agent_ii/obligations.py` adds a fail-closed, per-request obligation verification reference gate. Run `python -m scripts.camcp39_obligation_demo --out evidence/camcp39-offline.json` and see `docs/CAMCP-39.md`. This is **not** a production executor: real protected audit, masking, approval, credentials and network-egress adapters remain mandatory in CAMCP-40/42. The legacy educational `engine.enforce()` is not suitable for production authorization.
+
+## CAMCP-40 — Trusted synchronous and asynchronous execution boundary
+
+See `docs/CAMCP-40.md` and `src/agent_ii/execution_boundary.py`. Defines typed
+Gateway intent, opaque-only SQS job reference, protected job store + atomic
+claim + **fresh execution-time reauthorization** interfaces, policy intersection
+and obligation verification before any dispatch. Execution is **OFF by default**.
+Includes safe deny-all Lambda placeholders, 32 unit tests and an offline simulator.
+It does **not** attach to the deployed Gateway or CAMCP-17 SQS Lambda, and does not
+implement real IAM-restricted adapters, durable idempotency, Entra delegation,
+secret redaction or network egress. Do not expose synthetic adapters to production.
+
+### CAMCP-41 — Managed Cedar policy (offline source; live approval pending)
+
+- `src/agent_ii/cedar_compiler.py`: exact demo tool Cedar statement, policy digest, deployment guards.
+- `scripts/camcp41_cedar.py`: offline proof package, **no AWS validation**.
+- `infrastructure/stacks/gateway_auth.py`: opt-in managed AgentCore Policy Engine and Policy, `LOG_ONLY` by default. The original interceptor and tool/entitlement policy must remain attached.
+- `docs/CAMCP-41.md`: seven-gate student deployment and defense, with security-review/ENFORCE guardrails.
+- For deployment, preserve all CAMCP-32 context flags and add `-c enable_cedar_policy=true -c cedar_mode=LOG_ONLY`; never promote to `ENFORCE` without approved live canary evidence.
+
+
+## CAMCP-42 — Agent II policy evidence, audit, egress and student defense
+
+- `src/agent_ii/audit_egress.py`: strict audit metadata, keyed pseudonyms, deterministic digests, provider egress policy preflight and unsigned/structural live evidence ledger. It does NOT enforce AWS network egress or verify a signed live manifest.
+- `docs/CAMCP-42.md`: seven-gate operations/security lab, 18 live acceptance criteria, 100-point student rubric.
+- `docs/CAMCP-42-STUDENT-DEFENSE.md`: interview-style student defense questions.
+- `scripts/camcp42_evidence.py`: offline evidence template/review, always `production_certified=false`; report incomplete ledger as exit code 2.
+- `tests/test_camcp42_audit_egress.py`: boundary-focused local security checks.
+
+Do not deploy protected E8/E9 workloads based on these simulations.
+
+
+## CAMCP-5 — MCP-to-MCP trust foundation
+
+See `docs/CAMCP-5.md`, `src/mcp_trust/registry.py`, `src/mcp_trust/identity_plan.py`, and `scripts/camcp5_trust_demo.py`. This is an offline **reference** and has no live OAuth/provider/GatewayTarget attachment. Stories CAMCP-43 through CAMCP-50 will implement remaining protected AWS components.
+
+## CAMCP-43 — Versioned MCP trust registry contract
+
+`src/mcp_trust/contract_v1.py`, `docs/CAMCP-43.md`, and `scripts/camcp43_contract_demo.py` implement the strict, offline-only tenant-scoped registry contract. Run `python -m scripts.camcp43_contract_demo --out evidence/camcp43-offline.json`. No AWS registry or OAuth provider is deployed by this stage.
+
+### CAMCP-44 — Protected MCP Trust Registry
+
+See [`docs/CAMCP-44.md`](docs/CAMCP-44.md) for strongly consistent, tenant-scoped reads, conditional DynamoDB transaction writes with same-table audit history, emergency disable, IAM separation, testing, and production blockers. `src/mcp_trust/protected_registry.py` requires separately authorized IAM adapters; its offline tests do not deploy or certify AWS IAM/audit immutability.
+
+### CAMCP-45 — Delegated GitHub OAuth (source foundation)
+
+See [`docs/CAMCP-45.md`](docs/CAMCP-45.md). New strict trusted-adapter
+contract in `src/mcp_trust/github_delegation.py`, offline demo
+`python -m scripts.camcp45_github_oauth_demo`, and optional reviewed
+administrative provider registration command `python -m scripts.camcp45_provision_github`.
+No provider, user consent or Gateway target is created during tests.
+
+## CAMCP-46 — Explicit machine-to-machine MCP authentication
+
+See `docs/CAMCP-46.md`. The `src/mcp_trust/service_auth.py` adapter validates a versioned approved service grant against registry metadata, current workload authorization, grant type, scope subset, audience binding and exact IAM role. It generates **metadata-only** AgentCore outbound credential configurations and never requests tokens. Run `python -m scripts.camcp46_service_demo --out evidence/camcp46-offline.json` for synthetic negative cases. Live OAuth/SigV4 execution, AWS IAM enforcement and audience verification are NOT implemented in this package.
+
+### CAMCP-47 — Protected downstream GatewayTarget binding
+
+See `docs/CAMCP-47.md`. The `src/mcp_trust/gateway_binding.py` reference compiler generates a **review-only**, no-token, no-deployment target plan after exact registry, approval, Gateway ARN, provider and scopes checks. Run `python -m scripts.camcp47_binding_demo --out evidence/camcp47-offline.json`. Live AWS GatewayTarget creation and IAM/network enforcement are **not included**.
+
+
+## CAMCP-48 — Downstream principal and scope isolation
+
+See `docs/CAMCP-48.md` and `src/mcp_trust/principal_isolation.py`. `DownstreamIntent` cannot supply identities, tokens, grant or provider IDs. `plan_isolated_call()` rereads exact current tenant/principal/target/approved scopes and current revocation using protected adapters. This is a non-executable offline reference; run `python -m scripts.camcp48_isolation_demo --out evidence/camcp48-offline.json`. Actual AWS user-bound token vault isolation, downstream verification and network restrictions require live gates.
+
+### CAMCP-49 — downstream trust security acceptance
+
+Use [`docs/CAMCP-49.md`](docs/CAMCP-49.md) for seven teaching gates and 18 live security cases. `python -m scripts.camcp49_acceptance --mode offline` runs 20 synthetic scenarios with no AWS, Entra or GitHub calls. `--mode template` creates an all-NOT_RUN ledger and `--mode review --manifest ...` performs *structural-only* review; it cannot verify signatures or certify live enforcement. Live registry, OAuth, target/network and SQS negative tests remain mandatory.
+
+
+### CAMCP-50 — MCP-to-MCP Operator Runbook / Student Defense
+
+- `docs/CAMCP-50.md`: consolidated seven-gate operations manual, IAM and rollback matrix, OAuth and trust troubleshooting, incident response and cost review.
+- `docs/CAMCP-50-STUDENT-DEFENSE.md`: 100-point individual practical exam and 20 oral questions.
+- `docs/CAMCP-50-HANDOFF.md`: deployment blockers and next-stage invariants.
+- `scripts/camcp50_handoff.py`: offline template / structural review checker. Its output is never a cloud security attestation.
+- `tests/test_camcp50_operator.py`: control-ledger validation and negative tests.
+
+### CAMCP-6 — GitHub Remote MCP Integration
+
+`docs/CAMCP-6.md` introduces an official hosted GitHub Remote MCP read-only target at `https://api.githubcopilot.com/mcp/readonly`, protected 3LO trust and tool-catalog preflight, a seven-gate student lab, and CAMCP-51–58 Jira roadmap. The `src/mcp_trust/github_remote.py` policy planner returns `REVIEW_ONLY` and **never** obtains tokens or executes MCP tools. Run `python -m scripts.camcp6_github_remote_demo --out evidence/camcp6-offline.json` for seven synthetic security cases. GitHub OAuth/AgentCore target attachment and live repository authorization remain NOT_RUN.
+
+### CAMCP-51 — GitHub Remote MCP endpoint and review-only tool catalog
+
+See [`docs/CAMCP-51.md`](docs/CAMCP-51.md), `src/mcp_trust/github_catalog.py`, `tests/test_camcp51_catalog.py`, and `scripts/camcp51_catalog_demo.py`. Approved tool names and canonical schema hashes are offline, **synthetic fixtures**, not live GitHub `tools/list` results; any added, missing, changed or unannotated tool denies reconciliation. Static schema digest and `readOnlyHint` are not source authentication or enforcement. Run `python -m scripts.camcp51_catalog_demo --out evidence/camcp51-offline.json`. AWS/GitHub OAuth, target attachment and real repo reads remain NOT_RUN.
+
+### CAMCP-52 — GitHub remote trust and OAuth binding
+
+`src/mcp_trust/github_registration.py` performs a strict **offline, review-only** consistency check across CAMCP-44 protected registry records, CAMCP-45 provider specification/receipt and exact callback approval, CAMCP-47 GatewayTarget binding, and CAMCP-51 approved vs observed read-only tool catalog. It rejects wrong tenants, providers, scopes, approvals, revisions, endpoints, stale tools and off-registry targets. It does **not** create registry records or GatewayTargets, acquire user consent, obtain access tokens, or invoke GitHub. The source models are not authentication proofs. See `docs/CAMCP-52.md` for seven learning gates, operational change control and live acceptance checklist. Run `python -m scripts.camcp52_registration_demo --out evidence/camcp52-offline.json`.
+
+### CAMCP-53 — guarded GitHub Remote MCP GatewayTarget deployment request
+
+`src/mcp_trust/github_deployment.py` compiles **review-only** AWS `CreateGatewayTarget` requests for the official read-only GitHub MCP endpoint after rechecking CAMCP-52/47 protected plans and an exact operator approval record. The approval object and digest are not a cryptographic authority. `defaultReturnUrl` is an approved enterprise application URL, not the GitHub provider callback. The compiler validates AWS boto3 request shape locally; any live `apply_reviewed_create()` requires a separately authenticated privileged admission callback (not implemented in this source package). `scripts/camcp53_gateway_target.py` provides offline preview and optional read-only AWS status inspection, **no --apply CLI**. `scripts/camcp53_deployment_demo.py` runs seven synthetic cases. See [`docs/CAMCP-53.md`](docs/CAMCP-53.md) for seven gates and live acceptance/rollback. No GatewayTarget created/updated and no OAuth consent performed by this release.
