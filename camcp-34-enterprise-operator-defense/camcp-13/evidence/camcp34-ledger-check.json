@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-12-01T04:33:44.837252+00:00",
+  "deployment_certified_by_this_script": false,
+  "gate_counts": {
+    "BLOCKED": 0,
+    "FAIL": 0,
+    "NOT_RUN": 18,
+    "PASS": 0
+  },
+  "issues": [
+    "Live security acceptance incomplete: at least one gate is not PASS",
+    "Independent security reviewer signoff absent",
+    "Live evidence has not been independently verified",
+    "L16 async reauthorization not evidenced; privileged async rollout blocked"
+  ],
+  "ledger_complete": false,
+  "live_testing_performed_by_this_script": false,
+  "mode": "LOCAL_LEDGER_REVIEW",
+  "rubric_max": 100,
+  "rubric_score": 0,
+  "stage": "CAMCP-34",
+  "warning": "Record is operator-supplied and not authenticated; external reviewer must independently validate AWS/Entra evidence"
+}

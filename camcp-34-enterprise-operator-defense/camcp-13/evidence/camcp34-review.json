@@ -1,0 +1,110 @@
+{
+  "change_ticket": "",
+  "gates": {
+    "L01": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L02": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L03": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L04": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L05": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L06": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L07": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L08": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L09": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L10": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L11": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L12": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L13": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L14": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L15": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L16": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L17": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    },
+    "L18": {
+      "evidence_ref": "",
+      "notes": "",
+      "status": "NOT_RUN"
+    }
+  },
+  "live_evidence_verified": false,
+  "mode": "OPERATOR_TEMPLATE",
+  "operator_notes": "Not run. Attach sanitized evidence after supervised live testing.",
+  "reviewer_id": "",
+  "rubric": {
+    "architecture": 0,
+    "authorization_revocation": 0,
+    "evidence_confidentiality": 0,
+    "iam": 0,
+    "live_deployment": 0,
+    "operations_cost": 0,
+    "oral_defense": 0
+  },
+  "security_signoff": false,
+  "stage": "CAMCP-34"
+}
