@@ -7,7 +7,7 @@ from cryptography.hazmat.primitives import serialization
 from pydantic import ValidationError
 from src.security_harness import (CASES,HarnessDenied,ThreatCase,HarnessInventory,CaseOutcome,
     EvidenceManifest,DetachedSignature,initial_inventory,build_manifest,canonical_bytes,
-    verify_signed_manifest,test_harness_ready,lambda_handler)
+    verify_signed_manifest,test_harness_ready as _harness_ready_fn,lambda_handler)
 
 NOW=1800000000
 
@@ -29,7 +29,7 @@ def verify(inv,m,pub,sig,**kw):
 
 class Tests(unittest.TestCase):
     def test_inventory_exact(self):self.assertEqual(len(initial_inventory().cases),24)
-    def test_inventory_dry(self):self.assertTrue(test_harness_ready(initial_inventory()))
+    def test_inventory_dry(self):self.assertTrue(_harness_ready_fn(initial_inventory()))
     def test_no_network_permissions(self):
         with self.assertRaises(ValidationError):HarnessInventory.model_validate({**initial_inventory().model_dump(),'network_enabled':True})
     def test_no_side_effects(self):
@@ -40,15 +40,15 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValidationError):initial_inventory().model_copy(update={'cases':tuple()}).model_validate(initial_inventory().model_copy(update={'cases':tuple()}).model_dump())
     def test_reordered_case(self):
         x=initial_inventory();l=list(x.cases);l[0],l[1]=l[1],l[0]
-        with self.assertRaises(HarnessDenied):test_harness_ready(x.model_copy(update={'cases':tuple(l)}))
+        with self.assertRaises(HarnessDenied):_harness_ready_fn(x.model_copy(update={'cases':tuple(l)}))
     def test_altered_expected(self):
         x=initial_inventory();l=list(x.cases);l[0]=l[0].model_copy(update={'expected':'REVIEW_ONLY'})
-        with self.assertRaises(HarnessDenied):test_harness_ready(x.model_copy(update={'cases':tuple(l)}))
+        with self.assertRaises(HarnessDenied):_harness_ready_fn(x.model_copy(update={'cases':tuple(l)}))
     def test_hidden_case_extra(self):
         x=initial_inventory();l=list(x.cases);l[0]=l[0].model_copy(update={'admin':True})
-        with self.assertRaises(HarnessDenied):test_harness_ready(x.model_copy(update={'cases':tuple(l)}))
+        with self.assertRaises(HarnessDenied):_harness_ready_fn(x.model_copy(update={'cases':tuple(l)}))
     def test_hidden_inventory_extra(self):
-        with self.assertRaises(HarnessDenied):test_harness_ready(initial_inventory().model_copy(update={'ignore_signatures':True}))
+        with self.assertRaises(HarnessDenied):_harness_ready_fn(initial_inventory().model_copy(update={'ignore_signatures':True}))
     def test_unknown_environment(self):
         with self.assertRaises(ValidationError):initial_inventory('PROD')
     def test_binds_sha(self):
