@@ -1,0 +1,138 @@
+{
+  "story": "CAMCP-94",
+  "mode": "OFFLINE_SYNTHETIC_SIGNED_BYTES_ONLY",
+  "cases": [
+    {
+      "id": "signed_bytes_review",
+      "expected": "BYTES_VERIFIED",
+      "observed": "BYTES_VERIFIED",
+      "pass": true
+    },
+    {
+      "id": "reordered_records",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "truncated_records",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "modified_record",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "cross_trace_tamper",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "wrong_signing_key",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "wrong_reviewer",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "expired_manifest",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "changed_retention",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "changed_kms",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "changed_cloudtrail",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "changed_worm_policy",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "forged_export_field",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "forged_context_field",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "duplicate_invocation",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "collector_outage",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "e8_cloud_log",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "consent_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "cedar_logonly",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "late_observation",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    }
+  ],
+  "passed": 20,
+  "total": 20,
+  "records_checked": 2,
+  "audit_head_sha256": "6f07585ceb667f822044e4c6c3980638c7f6d29c378e1c416526d03e3eb16889",
+  "manifest_sha256": "e242fedd8a8e866b92708802ebbc8fe0b6bb488facfb7153a69c8b1bca2a1bfb",
+  "demo_private_key_saved": false,
+  "real_cloud_calls": 0,
+  "original_source_authenticated": false,
+  "kms_encryption_verified": false,
+  "cloudtrail_delivery_verified": false,
+  "worm_immutability_verified": false,
+  "production_certified": false
+}

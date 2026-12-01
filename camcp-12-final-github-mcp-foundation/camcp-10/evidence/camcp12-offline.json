@@ -1,0 +1,179 @@
+{
+  "cases": [
+    {
+      "case": "approved_repository_read",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "case": "approved_issue_rehearsal",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "case": "no_user_approval",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "no_exception",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "forbid_create_pull_request",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "forbid_delete_issue",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "forbid_merge_pull_request",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_jwt_signature_verified",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_jwt_audience_gateway",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_subject_tenant_bound",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_gateway_inbound_auth",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_cedar_enforce",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_cedar_permit",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_consent_current",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_user_bound_github_oauth",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_outbound_token_audience_correct",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_broker_healthy",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_official_target_catalog_current",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_enterprise_direct_bypass_blocked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_original_agents_readonly",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_egress_policy_current",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_revoked_employee",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_wrong_repository",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_wrong_mcp_target",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_expired_policy",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_stale_write_approval",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_other_user_approval",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "case": "deny_forged_request_field",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    }
+  ],
+  "github_issue_created": false,
+  "live_gateway_verified": false,
+  "mcp_dispatched": false,
+  "mode": "OFFLINE_FINAL_DEMO_CONTRACT_ONLY",
+  "passed": 28,
+  "production_approved": false,
+  "total": 28
+}

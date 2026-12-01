@@ -1,0 +1,12 @@
+{
+  "mode": "OFFLINE_EVIDENCE_STRUCTURE_ONLY",
+  "gate_count": 32,
+  "pass_records": 0,
+  "fail_records": 0,
+  "blocked_records": 0,
+  "not_run_records": 32,
+  "cloud_tests_executed": false,
+  "signed_evidence_authenticated": false,
+  "enterprise_bypass_verified": false,
+  "production_certified": false
+}

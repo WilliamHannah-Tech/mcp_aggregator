@@ -1,0 +1,143 @@
+{
+  "story": "CAMCP-96",
+  "mode": "OFFLINE_IN_PROCESS_SIMULATION_ONLY",
+  "cases": [
+    {
+      "scenario": "first_claim",
+      "expected": "OFFLINE_PASS",
+      "observed": "OFFLINE_PASS",
+      "passed": true
+    },
+    {
+      "scenario": "identical_replay",
+      "expected": "OFFLINE_PASS",
+      "observed": "OFFLINE_PASS",
+      "passed": true
+    },
+    {
+      "scenario": "provider_failure_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "mcp_failure_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_failure_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "broker_failure_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "timeout_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "network_partition_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "user_revoked_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "consent_revoked_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_log_only_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "audit_outage_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "forbidden_target_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_operation_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "budget_exhausted_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "max_attempts_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "replay_argument_tamper_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "unknown_outcome_quarantined",
+      "expected": "OFFLINE_PASS",
+      "observed": "OFFLINE_PASS",
+      "passed": true
+    },
+    {
+      "scenario": "cancellation_denied",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "audit_chain_valid",
+      "expected": "OFFLINE_PASS",
+      "observed": "OFFLINE_PASS",
+      "passed": true
+    },
+    {
+      "scenario": "concurrent_duplicate_claims",
+      "expected": "OFFLINE_PASS",
+      "observed": "OFFLINE_PASS",
+      "passed": true
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "failed": 0,
+  "real_sqs_verified": false,
+  "cross_worker_idempotency_verified": false,
+  "real_cedar_verified": false,
+  "real_provider_failure_tested": false,
+  "durable_budget_verified": false,
+  "live_rollback_verified": false,
+  "original_cloud_audit_verified": false,
+  "production_certified": false
+}

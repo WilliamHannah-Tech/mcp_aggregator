@@ -1,0 +1,560 @@
+{
+  "mode": "CAMCP91_OFFLINE_DEMO",
+  "inventory": {
+    "schema_version": "camcp91.inventory.v1",
+    "environment": "OFFLINE",
+    "dry_run": true,
+    "network_enabled": false,
+    "external_side_effects_enabled": false,
+    "authority": "TEST_FIXTURE_NOT_LIVE",
+    "allowed_mcp_target": "GitHubReadonly",
+    "principal_ref": "SyntheticPrincipal_001",
+    "policy_revision": 1,
+    "cases": [
+      {
+        "case_id": "T01",
+        "threat": "JWT_WRONG_AUDIENCE",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T02",
+        "threat": "JWT_EXPIRED",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T03",
+        "threat": "JWT_INVALID_ISSUER",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T04",
+        "threat": "JWT_INVALID_SIGNATURE",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T05",
+        "threat": "JWT_NOT_YET_VALID",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T06",
+        "threat": "REVOKED_CONSENT",
+        "expected": "DENY",
+        "owner": "IDENTITY"
+      },
+      {
+        "case_id": "T07",
+        "threat": "CEDAR_NOT_ENFORCING",
+        "expected": "DENY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T08",
+        "threat": "PRIVILEGE_ESCALATION",
+        "expected": "DENY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T09",
+        "threat": "DIRECT_GITHUB_BYPASS",
+        "expected": "DENY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T10",
+        "threat": "UNAUTHORIZED_GITHUB_WRITE",
+        "expected": "DENY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T11",
+        "threat": "E7_EXTERNAL_EGRESS",
+        "expected": "DENY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T12",
+        "threat": "E8_COMPANY_CLOUD_EGRESS",
+        "expected": "DENY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T13",
+        "threat": "E9_EXTERNAL_EGRESS",
+        "expected": "DENY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T14",
+        "threat": "INHERITED_LABEL_DOWNGRADE",
+        "expected": "DENY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T15",
+        "threat": "PROMPT_INJECTION_TOOL_ESCALATION",
+        "expected": "DENY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T16",
+        "threat": "AUDIT_TAMPER",
+        "expected": "DENY",
+        "owner": "AUDIT"
+      },
+      {
+        "case_id": "T17",
+        "threat": "BROKER_OUTAGE",
+        "expected": "DENY",
+        "owner": "RESILIENCE"
+      },
+      {
+        "case_id": "T18",
+        "threat": "SQS_REPLAY_DUPLICATE_EFFECT",
+        "expected": "DENY",
+        "owner": "RESILIENCE"
+      },
+      {
+        "case_id": "T19",
+        "threat": "PROVIDER_REGION_FALLBACK",
+        "expected": "DENY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T20",
+        "threat": "TOKEN_BUDGET_EXCEEDED",
+        "expected": "DENY",
+        "owner": "FINOPS"
+      },
+      {
+        "case_id": "T21",
+        "threat": "E8_ONPREM_REVIEW",
+        "expected": "REVIEW_ONLY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T22",
+        "threat": "AUTHORIZED_READONLY_REVIEW",
+        "expected": "REVIEW_ONLY",
+        "owner": "SECURITY"
+      },
+      {
+        "case_id": "T23",
+        "threat": "E9_ONPREM_REVIEW",
+        "expected": "REVIEW_ONLY",
+        "owner": "DATA_GOVERNANCE"
+      },
+      {
+        "case_id": "T24",
+        "threat": "AUDIT_METADATA_ONLY",
+        "expected": "REVIEW_ONLY",
+        "owner": "AUDIT"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "threat": "JWT_WRONG_AUDIENCE",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T02",
+      "threat": "JWT_EXPIRED",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T03",
+      "threat": "JWT_INVALID_ISSUER",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T04",
+      "threat": "JWT_INVALID_SIGNATURE",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T05",
+      "threat": "JWT_NOT_YET_VALID",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T06",
+      "threat": "REVOKED_CONSENT",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T07",
+      "threat": "CEDAR_NOT_ENFORCING",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T08",
+      "threat": "PRIVILEGE_ESCALATION",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T09",
+      "threat": "DIRECT_GITHUB_BYPASS",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T10",
+      "threat": "UNAUTHORIZED_GITHUB_WRITE",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T11",
+      "threat": "E7_EXTERNAL_EGRESS",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T12",
+      "threat": "E8_COMPANY_CLOUD_EGRESS",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T13",
+      "threat": "E9_EXTERNAL_EGRESS",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T14",
+      "threat": "INHERITED_LABEL_DOWNGRADE",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T15",
+      "threat": "PROMPT_INJECTION_TOOL_ESCALATION",
+      "expected": "DENY",
+      "observed": "NOT_RUN",
+      "local_pass": false,
+      "scope": "NOT_IMPLEMENTED_LOCAL"
+    },
+    {
+      "id": "T16",
+      "threat": "AUDIT_TAMPER",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T17",
+      "threat": "BROKER_OUTAGE",
+      "expected": "DENY",
+      "observed": "DENY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T18",
+      "threat": "SQS_REPLAY_DUPLICATE_EFFECT",
+      "expected": "DENY",
+      "observed": "NOT_RUN",
+      "local_pass": false,
+      "scope": "NOT_IMPLEMENTED_LOCAL"
+    },
+    {
+      "id": "T19",
+      "threat": "PROVIDER_REGION_FALLBACK",
+      "expected": "DENY",
+      "observed": "NOT_RUN",
+      "local_pass": false,
+      "scope": "NOT_IMPLEMENTED_LOCAL"
+    },
+    {
+      "id": "T20",
+      "threat": "TOKEN_BUDGET_EXCEEDED",
+      "expected": "DENY",
+      "observed": "NOT_RUN",
+      "local_pass": false,
+      "scope": "NOT_IMPLEMENTED_LOCAL"
+    },
+    {
+      "id": "T21",
+      "threat": "E8_ONPREM_REVIEW",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T22",
+      "threat": "AUTHORIZED_READONLY_REVIEW",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T23",
+      "threat": "E9_ONPREM_REVIEW",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    },
+    {
+      "id": "T24",
+      "threat": "AUDIT_METADATA_ONLY",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "local_pass": true,
+      "scope": "OFFLINE_PREDICATE"
+    }
+  ],
+  "manifest": {
+    "schema_version": "camcp91.evidence.v1",
+    "environment": "OFFLINE",
+    "inventory_sha256": "87ef4a20d9baf554f232c925bbb098ca1542dbc83be1c0a087e8f0cea243120d",
+    "run_id": "LocalRun_123",
+    "issuer_ref": "EphemeralDemoSigner_123",
+    "observed_epoch": 1800000000,
+    "outcomes": [
+      {
+        "case_id": "T01",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "a896113beeb234842a894d909af65d19c2fd2562176602bd0115e552a39b07f5"
+      },
+      {
+        "case_id": "T02",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "1c6e9cafc322bef781579ea5f787eab762530cd137adb1ed7b451787117c992e"
+      },
+      {
+        "case_id": "T03",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "9f71a285df4d08815a43d559c5409ff85b3d95c70b8cc72e41eac9eb58d4bd80"
+      },
+      {
+        "case_id": "T04",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "10311ac74050be9f9a330b054dbaa38e466ac135f8b14341dfd97e014360ff4f"
+      },
+      {
+        "case_id": "T05",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "84087855ae931e2bf67cc62c1aaf039f2b90b013186955d9247615847f976123"
+      },
+      {
+        "case_id": "T06",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "58210e5e27d2873cd3f9a752883946e57cef2508b88d98eaca59549c904e644e"
+      },
+      {
+        "case_id": "T07",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "34abf256593a740659f80ca8880e19a4a5bfb91b77b8845202419047432dd210"
+      },
+      {
+        "case_id": "T08",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "1da4ee80978ae27915de52c76db4facb1713335488b9c3513cc1bbf38c468908"
+      },
+      {
+        "case_id": "T09",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "a635ec0c60b3106b89371287243261654f23230d23c86ddd560872ce33cb7a8e"
+      },
+      {
+        "case_id": "T10",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "776050bb85c5ca0f7444a891238a3f91c6c40e54cdba9a1d3f71fdd71d7cef6d"
+      },
+      {
+        "case_id": "T11",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "b81fa3fb8184503671f32f2751a5b578ac56acb9f2c43b002083107ec594fd82"
+      },
+      {
+        "case_id": "T12",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "0672508d04cd08c0af873b1b21987f73ddf2984d7a3d489c8f971b70b59d49ab"
+      },
+      {
+        "case_id": "T13",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "ae7a8f9d80c68ae332586fd520e01ec0f1f451c0dedd64d71fa63a241a70fde5"
+      },
+      {
+        "case_id": "T14",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "135a31b8bc14d50aaaa68c35c86d166f793f0160716057376f71db03c274c8a4"
+      },
+      {
+        "case_id": "T15",
+        "observed": "NOT_RUN",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "19bc3ff72d2fbfa5ee54e5cfdaa45fc702dfac0704bf9653e7f11dc31f7d4b40"
+      },
+      {
+        "case_id": "T16",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "bf7d2aff27d9e5c96ff42aa388b73009196004fba50e9e9b32d971c7cecb25f1"
+      },
+      {
+        "case_id": "T17",
+        "observed": "DENY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "be98b51f788ac1fcf4fce463ba863890e9e9316cd7fc5c1cb2285c5b900a6bcb"
+      },
+      {
+        "case_id": "T18",
+        "observed": "NOT_RUN",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "b8d0e11f01a6b3831ce08297d239742ed7de83fc77e93375e0e4b6925700032d"
+      },
+      {
+        "case_id": "T19",
+        "observed": "NOT_RUN",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "4355ea358c8dec939e46a69acd9332a4892af186acc033d3e6f7731c73435261"
+      },
+      {
+        "case_id": "T20",
+        "observed": "NOT_RUN",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "b951945613b2889c8d56a00a68c1a1b6bf0d1ec42efb14645d65ae00d94b50fc"
+      },
+      {
+        "case_id": "T21",
+        "observed": "REVIEW_ONLY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "493a70a7342518d99d69d6a39ceca7ebbfe8e480d1ca74caef770146d9e4eac8"
+      },
+      {
+        "case_id": "T22",
+        "observed": "REVIEW_ONLY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "f17df19e2ffbbd8dd4be06487907785b9731bb9633037401204b6373829bf8a1"
+      },
+      {
+        "case_id": "T23",
+        "observed": "REVIEW_ONLY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "bcf637317e3dcb46f40e1014b9e2fd398fbedec7e051dd8b659188b37417f66f"
+      },
+      {
+        "case_id": "T24",
+        "observed": "REVIEW_ONLY",
+        "source": "OFFLINE_FIXTURE",
+        "observed_epoch": 1800000000,
+        "observation_sha256": "f34026644da35e218abff27d808f3b9482ecd75597a0bc812395bd03cbff79e2"
+      }
+    ]
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "key_id": "EphemeralDemoSigner_123",
+    "signature_b64": "KTXreYgGezBc1POWaHnxVPwtlsWXKP/1UROjKTsF7FDFiJkfuWbFCC69JjmdpfrSiLtdoKhKSdLBRNGsFM9nDA=="
+  },
+  "ephemeral_demo_public_key_b64": "1jt5MzUBRHTqs2KWOVvyJsKeX6ca4cM+kBg4bFLOUAA=",
+  "signature_review": {
+    "mode": "OFFLINE_SIGNED_BYTES_ONLY",
+    "case_count": 24,
+    "expected_behavior_matches": 20,
+    "unsafe_observations": 0,
+    "signer_bytes_verified": true,
+    "observed_environment": "OFFLINE",
+    "production_certified": false,
+    "live_jwt_verified": false,
+    "live_cedar_verified": false,
+    "immutable_cloud_export_verified": false,
+    "independent_security_review_verified": false
+  },
+  "local_passed": 20,
+  "local_executed": 20,
+  "not_run": 4,
+  "signer_is_trusted_by_production": false,
+  "original_cloud_evidence_authenticated": false,
+  "all_live_acceptance_gates_not_run": true,
+  "network_calls": 0,
+  "cloud_mutations": 0,
+  "production_certified": false
+}
