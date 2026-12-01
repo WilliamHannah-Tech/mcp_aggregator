@@ -1,0 +1,41 @@
+# CAMCP-13 — CDK bootstrap and GitHub OIDC deployment identity
+
+A minimal AWS CDK v2 Python starter for the Central Agentic MCP project. The stage establishes a tightly scoped **entry identity** for GitHub Actions and separates administrator bootstrap from CI usage. It intentionally does not deploy the future AgentCore gateway or GitHub MCP integrations.
+
+## Start here
+See [docs/DEPLOY.md](docs/DEPLOY.md) for setup, one-time bootstrap, OIDC subject verification, synth and deployment gates.
+
+## Security notes
+- No AWS access keys in GitHub Secrets.
+- Trust requires exact GitHub OIDC `aud` and `sub` matches.
+- The GitHub entry role can assume only named CDK bootstrap roles for the chosen account/region/qualifier. **The permissions of the CloudFormation execution role created by CDK bootstrap must be separately hardened.**
+- The workflow performs only credentials + synthesis, and does not yet deploy workload stacks.
+- The GitHub OIDC provider can exist only once per issuer in an AWS account; reuse if already present.
+
+This project is source scaffolding only; no live AWS resources or GitHub repository have been created by this package.
+
+
+## CAMCP-14 — IAM / KMS security baseline
+
+The `CAMCP-Security-Dev` stack now defines retained KMS key `alias/camcp-dev-data`, distinct execution roles for identity/policy/connector/audit/smoke, and a minimal Lambda KMS crypto round-trip using a required encryption context. See [docs/CAMCP-14.md](docs/CAMCP-14.md). Synthesize independently using `-c target=security` (GitHub OIDC subject not needed to synth this stack).
+
+## CAMCP-15 — DynamoDB and S3 data foundation
+
+`CAMCP-Data-Dev` creates four encrypted, on-demand DynamoDB tables (with PITR and TTL where appropriate), two private versioned SSE-KMS S3 buckets and a separate retained storage KMS key. All data resources default to retention rather than deletion. No runtime role is granted application data access yet. See [docs/CAMCP-15.md](docs/CAMCP-15.md).
+
+```bash
+cdk synth CAMCP-Data-Dev -c target=data -c account=123456789012 -c region=us-east-1
+```
+
+## CAMCP-16: observability and cost guardrails
+
+Added `CAMCP-Observability-Dev` with CloudTrail management audit,
+CloudWatch policy metric filters/alarms, SNS notifications, optional AWS Budgets,
+and an application JSON redaction helper. See `docs/CAMCP-16.md`.
+
+This stack does not create a budget without an explicit notification email and
+has not been deployed or synthesized in the authoring environment.
+
+## CAMCP-17 — execution foundation
+
+Stage 17 extends the cumulative project with `CAMCP-Execution-Dev`: a health Lambda with read-only demo-tenant configuration access and an EventBridge/SQS workflow worker with bounded retries, per-record failure reporting, a DLQ and a CloudWatch alarm. See [`docs/CAMCP-17.md`](docs/CAMCP-17.md) for commands and the **no-live-deployment** qualification. `-c target=execution` selects the new stack. Deploy data and observability stacks first.
