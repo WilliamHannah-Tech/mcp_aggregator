@@ -1,0 +1,183 @@
+{
+  "actual_catalog_sync_verified": false,
+  "actual_gateway_target_verified": false,
+  "cases": [
+    {
+      "expected": "READ",
+      "name": "read_repo",
+      "observed": "READ",
+      "passed": true
+    },
+    {
+      "expected": "READ",
+      "name": "read_metadata",
+      "observed": "READ",
+      "passed": true
+    },
+    {
+      "expected": "READ",
+      "name": "read_tree",
+      "observed": "READ",
+      "passed": true
+    },
+    {
+      "expected": "SEPARATE_APPROVED_CREATE_ISSUE",
+      "name": "review_approved_issue",
+      "observed": "SEPARATE_APPROVED_CREATE_ISSUE",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_unapproved_issue",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_create_pr",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_merge",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_delete",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_client_credentials",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_token_passthrough",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_unconsented_user",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_revoked_token",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_same_token",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_same_audience",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_wrong_tenant",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_wrong_original_user",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_missing_read_scope",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_missing_write_scope",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_cedar_log_only",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_cedar_deny",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_broker_down",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_catalog_not_synced",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_catalog_revision_drift",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_redirect",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_enterprise_bypass",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_approval_missing_security",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_stale_provider",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "reject_old_specialist_write",
+      "observed": "DENIED",
+      "passed": true
+    }
+  ],
+  "credentials_leased": false,
+  "github_issue_created": false,
+  "live_oauth_grant_verified": false,
+  "mcp_dispatched": false,
+  "mode": "OFFLINE_OAUTH_MCP_REHEARSAL_ONLY",
+  "passed": 28,
+  "production_certified": false,
+  "real_identity_verified": false,
+  "total": 28
+}

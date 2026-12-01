@@ -1,0 +1,271 @@
+{
+  "schema_version": "camcp98.operator.v1",
+  "story": "CAMCP-98",
+  "environment": "STAGING",
+  "controls": [
+    {
+      "control_id": "O01",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Approved DEV/STAGING isolation, inventory, owners and change window",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O02",
+      "owner": "SECURITY",
+      "objective": "Pinned source revision, dependency manifest and threat model",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O03",
+      "owner": "IDENTITY",
+      "objective": "Entra issuer, audience, JWT, JWKS and user tenant validation",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O04",
+      "owner": "IDENTITY",
+      "objective": "Delegated consent, revocation and outbound resource token proof",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O05",
+      "owner": "SECURITY",
+      "objective": "Cedar ENFORCE decision with original principal and policy revision",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O06",
+      "owner": "SECURITY",
+      "objective": "Central MCP broker only; direct GitHub bypass control or documented risk",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O07",
+      "owner": "SECURITY",
+      "objective": "GitHub MCP /readonly and unauthorized write/delete/admin denied",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O08",
+      "owner": "DATA_GOVERNANCE",
+      "objective": "Authoritative E7 cloud/onprem classification and downgrade denial",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O09",
+      "owner": "DATA_GOVERNANCE",
+      "objective": "E8/E9 onprem-only model, tool and fallback network proof",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O10",
+      "owner": "DATA_GOVERNANCE",
+      "objective": "E8/E9 storage, log, queue, cache, backup and telemetry proof",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O11",
+      "owner": "SECURITY",
+      "objective": "Prompt-injection and malicious MCP description quarantine",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O12",
+      "owner": "SECURITY",
+      "objective": "Revoke user mid-graph; stop new tool actions and redrive",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O13",
+      "owner": "AUDIT",
+      "objective": "Correlated user agent policy trace MCP target and action audit",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O14",
+      "owner": "AUDIT",
+      "objective": "Redaction and metadata-only log leak resistance",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O15",
+      "owner": "AUDIT",
+      "objective": "Original producer event receipts and independently verified chain head",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O16",
+      "owner": "AUDIT",
+      "objective": "KMS, CloudTrail, retention and real immutable export controls",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O17",
+      "owner": "RESILIENCE",
+      "objective": "Cedar, broker, MCP, model and identity provider outage drills",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O18",
+      "owner": "RESILIENCE",
+      "objective": "SQS redrive, DLQ and durable cross-worker idempotency",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O19",
+      "owner": "FINOPS",
+      "objective": "Atomic per-user/run/agent budgets and unknown-outcome reconciliation",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O20",
+      "owner": "RESILIENCE",
+      "objective": "Cancellation, queue drain, recovery time and safe rollback",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O21",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Monitoring alerts, incident response and restoration validated",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O22",
+      "owner": "SECURITY",
+      "objective": "Independent original cloud evidence and bypass adjudication",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O23",
+      "owner": "DATA_GOVERNANCE",
+      "objective": "Independent egress and classification signoff",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    },
+    {
+      "control_id": "O24",
+      "owner": "CLOUD_PLATFORM",
+      "objective": "Independent final release authority and unresolved blockers logged",
+      "environment": "STAGING",
+      "status": "NOT_RUN",
+      "evidence_ref": "",
+      "evidence_sha256": "",
+      "reviewer_ref": "",
+      "observed_epoch": 0
+    }
+  ]
+}

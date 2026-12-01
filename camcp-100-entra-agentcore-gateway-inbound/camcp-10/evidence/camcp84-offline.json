@@ -1,0 +1,108 @@
+{
+  "story": "CAMCP-84",
+  "mode": "OFFLINE_SYNTHETIC",
+  "live_mcp_invoked": false,
+  "live_github_read": false,
+  "crewai_invoked": false,
+  "source_security_attested": false,
+  "total": 16,
+  "passed": 16,
+  "scenarios": [
+    {
+      "scenario": "approved_manifest_observation",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "approved_workflow_observation",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "unapproved_file",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_revision",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "changed_file_content",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "forged_remote_provenance",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_original_principal",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_not_enforcing",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "catalog_scope_removed",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "catalog_readonly_removed",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "stale_catalog",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "forged_catalog_extra",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "broker_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "invalid_extra_metadata",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_hash_manifest",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_tool",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    }
+  ]
+}

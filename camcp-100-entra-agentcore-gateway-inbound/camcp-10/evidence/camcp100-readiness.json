@@ -1,0 +1,9 @@
+{
+  "complete": 0,
+  "live_gateway_verified": false,
+  "mode": "STRUCTURAL_LIVE_READINESS_ONLY",
+  "original_evidence_authenticated": false,
+  "production_certified": false,
+  "release_ready": false,
+  "total": 16
+}

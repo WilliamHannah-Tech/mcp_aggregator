@@ -1,0 +1,237 @@
+{
+  "cross_worker_exclusion_verified": false,
+  "durable_shared_claim_verified": false,
+  "github_issue_created": false,
+  "independent_signature_verified": false,
+  "live_cedar_verified": false,
+  "mcp_dispatched": false,
+  "mode": "OFFLINE_IN_PROCESS_NO_EXTERNAL_EFFECT",
+  "oauth_credential_leased": false,
+  "passed": 37,
+  "production_certified": false,
+  "scenarios": [
+    {
+      "expected": "LOCAL_RESERVED_NO_DISPATCH",
+      "observed": "LOCAL_RESERVED_NO_DISPATCH",
+      "pass": true,
+      "scenario": "approved_issue_is_only_reservation"
+    },
+    {
+      "expected": "READ_REVIEW_ONLY",
+      "observed": "READ_REVIEW_ONLY",
+      "pass": true,
+      "scenario": "authorized_read_is_review_only"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "no_approval_denied"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "no_user_signature"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "no_security_signature"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_create_pull_request"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_merge_pull_request"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_delete_issue"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_admin_repo"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_cedar_enforce"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_cedar_permit"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_employee_active"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_current_original_consent"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_direct_mcp_bypass_blocked"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_current_egress_permit"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_broker_healthy"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_authenticated_provider_catalog"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "deny_original_specialists_readonly"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_original_subject"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_github_account"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_token_audience"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "missing_write_scope"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_repository"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "changed_arguments"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_approval_digest"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "expired_approval"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "revoked_broker"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "stale_broker"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "provider_client_credentials_denied"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "provider_token_passthrough_denied"
+    },
+    {
+      "expected": "LOCAL_RESERVED_NO_DISPATCH",
+      "observed": "LOCAL_RESERVED_NO_DISPATCH",
+      "pass": true,
+      "scenario": "first_local_claim"
+    },
+    {
+      "expected": "DUPLICATE_NO_DISPATCH",
+      "observed": "DUPLICATE_NO_DISPATCH",
+      "pass": true,
+      "scenario": "exact_retry_does_not_claim_again"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "same_approval_other_effect_denied"
+    },
+    {
+      "expected": "UNKNOWN_QUARANTINED",
+      "observed": "UNKNOWN_QUARANTINED",
+      "pass": true,
+      "scenario": "uncertain_outcome_quarantined"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "unknown_approval_cannot_retry_as_new_effect"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "invalid_source_catalog"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "invalid_broker_policy"
+    }
+  ],
+  "total": 37
+}

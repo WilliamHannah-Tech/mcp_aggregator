@@ -1,0 +1,13 @@
+{
+  "externally_verified": 0,
+  "gate_count": 20,
+  "github_issue_created": false,
+  "independent_signatures_verified": false,
+  "live_gateway_verified": false,
+  "mode": "STRUCTURAL_RECORD_REVIEW_ONLY",
+  "not_run": 20,
+  "production_approved": false,
+  "release_decision": "BLOCKED",
+  "release_ready": false,
+  "self_reported_pass": 0
+}

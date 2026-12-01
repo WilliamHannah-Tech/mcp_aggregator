@@ -1,0 +1,11 @@
+{
+  "github_issue_created": false,
+  "independent_signature_verified": false,
+  "live_gateway_verified": false,
+  "mode": "UNAUTHENTICATED_LIVE_LEDGER_STRUCTURAL_REVIEW",
+  "original_provider_event_verified": false,
+  "passed": 0,
+  "production_certified": false,
+  "release_ready": false,
+  "total": 20
+}

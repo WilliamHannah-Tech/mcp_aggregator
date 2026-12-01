@@ -1,0 +1,12 @@
+{
+  "complete": 0,
+  "durable_shared_claim_verified": false,
+  "github_issue_created": false,
+  "independent_signoff_verified": false,
+  "live_policy_verified": false,
+  "mode": "UNAUTHENTICATED_STRUCTURAL_REVIEW",
+  "production_certified": false,
+  "real_provider_evidence_authenticated": false,
+  "release_ready": false,
+  "total": 18
+}

@@ -1,0 +1,133 @@
+{
+  "gates": [
+    {
+      "evidence_ref": null,
+      "gate_id": "O01",
+      "objective": "Approved tenant, subject and GitHub user account consent shown in provider portal",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O02",
+      "objective": "Real user-delegated authorization code or OBO grant verified, not application-only",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O03",
+      "objective": "Real inbound and outbound resource tokens differ and audiences match targets",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O04",
+      "objective": "AgentCore Identity credential provider configured and independently inventoried",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O05",
+      "objective": "Official GitHub remote MCP endpoint registered in approved AWS account and Region",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O06",
+      "objective": "Outbound MCP endpoint pinned, redirect and alternate-endpoint bypass denied",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O07",
+      "objective": "Authenticated tools/list synchronized and exact provider tool schema digests pinned",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O08",
+      "objective": "Read-only GitHub metadata/file/tree operations authorized for allowlisted demo repo",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O09",
+      "objective": "No original employee consent or grant triggers denial before downstream call",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O10",
+      "objective": "GitHub user grant revoked and retry/token refresh fail closed",
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O11",
+      "objective": "Untrusted changed tool descriptions/schema rejected without synchronization",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O12",
+      "objective": "Official GitHub MCP direct access outside broker blocked or residual risk documented",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O13",
+      "objective": "Read-only specialists prohibited from issue-create, PR, merge and delete",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O14",
+      "objective": "Explicit user and Security-approved create_issue scope bound and consumed atomically only at live dispatch",
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O15",
+      "objective": "Real original user, policy revision, trace, MCP target and action correlated in signed logs",
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "evidence_ref": null,
+      "gate_id": "O16",
+      "objective": "Independent live reviewer validates evidence/rollback and no secrets in logs",
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "LIVE_GATES_NOT_RUN"
+}

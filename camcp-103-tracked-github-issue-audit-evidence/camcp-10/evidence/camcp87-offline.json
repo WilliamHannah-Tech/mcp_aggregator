@@ -1,0 +1,152 @@
+{
+  "story": "CAMCP-87",
+  "mode": "OFFLINE_SYNTHETIC_NEVER_LIVE",
+  "langgraph_invoked": false,
+  "crewai_invoked": false,
+  "llm_invoked": false,
+  "mcp_dispatched": false,
+  "github_called": false,
+  "cloud_called": false,
+  "live_authorization_verified": false,
+  "stage_count": 3,
+  "security_candidates": 2,
+  "compliance_candidate_mappings": 6,
+  "stage_receipts": [
+    {
+      "role": "repository",
+      "stage": "REPOSITORY_REVIEW",
+      "input_digest": "8e754ed40f2dfff35bfaba6a94bcb457b64766222c1028ca5cd89007c77562f0",
+      "output_digest": "2080731ebb2917143bc0bb5cdf8a11b45ff94c99147b3cb9110490872c66f637",
+      "evidence_count": 3,
+      "max_iterations": 2,
+      "token_ceiling": 4000,
+      "cost_ceiling_microusd": 150000
+    },
+    {
+      "role": "security",
+      "stage": "SECURITY_REVIEW",
+      "input_digest": "2080731ebb2917143bc0bb5cdf8a11b45ff94c99147b3cb9110490872c66f637",
+      "output_digest": "55cb9d8f5ad69cd0622f9f308ae560eb96b6cae39f00626d5d4dcb77c8325886",
+      "evidence_count": 2,
+      "max_iterations": 2,
+      "token_ceiling": 4000,
+      "cost_ceiling_microusd": 150000
+    },
+    {
+      "role": "compliance",
+      "stage": "COMPLIANCE_REVIEW",
+      "input_digest": "55cb9d8f5ad69cd0622f9f308ae560eb96b6cae39f00626d5d4dcb77c8325886",
+      "output_digest": "4462beaf9dea516bb5733ef3e88693e8aff8c628caa82d41cca174529e6afbb7",
+      "evidence_count": 6,
+      "max_iterations": 2,
+      "token_ceiling": 4000,
+      "cost_ceiling_microusd": 150000
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "three_specialist_fanin",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "repeatability",
+      "expected": "REVIEW_ONLY",
+      "actual": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_principal",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cancelled_run",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "revoked_run",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "cedar_not_enforcing",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "user_bound_broker_missing",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "consent_revoked",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "write_permission",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_repo",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "wrong_commit",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "incorrect_policy_revision",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "stale_policy",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "forged_run_role",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "tampered_repo_file",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "forged_remote_provenance",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    },
+    {
+      "scenario": "repo_permission_removed",
+      "expected": "DENIED",
+      "actual": "DENIED",
+      "passed": true
+    }
+  ],
+  "passed": 17,
+  "total": 17
+}

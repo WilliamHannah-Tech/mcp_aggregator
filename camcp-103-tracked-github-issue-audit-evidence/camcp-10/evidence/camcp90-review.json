@@ -1,0 +1,19 @@
+{
+  "mode": "STRUCTURAL_HANDOFF_ONLY",
+  "story": "CAMCP-90",
+  "environment": "STAGING",
+  "live_acceptance_pass_records": 0,
+  "live_acceptance_not_run": 32,
+  "operator_pass_records": 0,
+  "operator_not_run": 24,
+  "operator_fail_records": 0,
+  "student_points": 0,
+  "student_maximum": 100,
+  "student_academic_pass": false,
+  "critical_failure_count": 0,
+  "release_ready": false,
+  "actual_cloud_tests_verified": false,
+  "original_evidence_authenticated": false,
+  "independent_signatures_verified": false,
+  "production_certified": false
+}
