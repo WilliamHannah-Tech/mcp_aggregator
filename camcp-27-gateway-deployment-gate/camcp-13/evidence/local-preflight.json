@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "account_format": true,
+    "aws_cli": false,
+    "cdk_cli": false,
+    "cdk_python": false,
+    "python": true,
+    "region_format": true
+  }
+}
