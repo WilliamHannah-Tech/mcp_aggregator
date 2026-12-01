@@ -1,0 +1,160 @@
+{
+  "steps": [
+    {
+      "deploy": [
+        "cdk",
+        "deploy",
+        "CAMCP-Security-Dev",
+        "-c",
+        "target=security",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1",
+        "--require-approval",
+        "broadening"
+      ],
+      "diff": [
+        "cdk",
+        "diff",
+        "CAMCP-Security-Dev",
+        "-c",
+        "target=security",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "stack": "CAMCP-Security-Dev",
+      "synth": [
+        "cdk",
+        "synth",
+        "CAMCP-Security-Dev",
+        "-c",
+        "target=security",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "target": "security"
+    },
+    {
+      "deploy": [
+        "cdk",
+        "deploy",
+        "CAMCP-Data-Dev",
+        "-c",
+        "target=data",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1",
+        "--require-approval",
+        "broadening"
+      ],
+      "diff": [
+        "cdk",
+        "diff",
+        "CAMCP-Data-Dev",
+        "-c",
+        "target=data",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "stack": "CAMCP-Data-Dev",
+      "synth": [
+        "cdk",
+        "synth",
+        "CAMCP-Data-Dev",
+        "-c",
+        "target=data",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "target": "data"
+    },
+    {
+      "deploy": [
+        "cdk",
+        "deploy",
+        "CAMCP-Observability-Dev",
+        "-c",
+        "target=observability",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1",
+        "--require-approval",
+        "broadening"
+      ],
+      "diff": [
+        "cdk",
+        "diff",
+        "CAMCP-Observability-Dev",
+        "-c",
+        "target=observability",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "stack": "CAMCP-Observability-Dev",
+      "synth": [
+        "cdk",
+        "synth",
+        "CAMCP-Observability-Dev",
+        "-c",
+        "target=observability",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "target": "observability"
+    },
+    {
+      "deploy": [
+        "cdk",
+        "deploy",
+        "CAMCP-Execution-Dev",
+        "-c",
+        "target=execution",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1",
+        "--require-approval",
+        "broadening"
+      ],
+      "diff": [
+        "cdk",
+        "diff",
+        "CAMCP-Execution-Dev",
+        "-c",
+        "target=execution",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "stack": "CAMCP-Execution-Dev",
+      "synth": [
+        "cdk",
+        "synth",
+        "CAMCP-Execution-Dev",
+        "-c",
+        "target=execution",
+        "-c",
+        "account=123456789012",
+        "-c",
+        "region=us-east-1"
+      ],
+      "target": "execution"
+    }
+  ]
+}
