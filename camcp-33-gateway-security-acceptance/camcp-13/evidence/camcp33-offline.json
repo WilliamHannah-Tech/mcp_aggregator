@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "camcp32_policy_scenarios": true,
+    "no_cloud_calls": true,
+    "policy_scenario_count": 7
+  },
+  "live_aws_tested": false,
+  "live_end_to_end_passed": false,
+  "live_entra_tested": false,
+  "mode": "OFFLINE_SIMULATED",
+  "passed": true,
+  "stage": "CAMCP-33"
+}
