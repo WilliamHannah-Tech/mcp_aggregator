@@ -1,0 +1,158 @@
+{
+  "suite": "CAMCP-26",
+  "execution_mode": "OFFLINE_SIMULATED",
+  "live_gateway_tested": false,
+  "live_entra_tested": false,
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "cases": [
+    {
+      "scenario": "valid-delegated-identity",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "forged-signature",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "wrong-tenant",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "wrong-issuer",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "wrong-audience",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "wrong-client-azp",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "expired-token",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "not-yet-valid",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "missing-scope",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "missing-app-role",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "app-only-token",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "wrong-token-version",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "missing-oid",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "role-string-not-array",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "missing-token",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "stale-token-role-removed",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "sensitive-force-refresh",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "sensitive-role-revoked",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "emergency-revocation",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "revocation-store-unavailable",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    },
+    {
+      "scenario": "assignment-source-unavailable-sensitive",
+      "expected": "DENY",
+      "observed": "DENY",
+      "status": "PASS",
+      "category": "offline"
+    }
+  ]
+}
