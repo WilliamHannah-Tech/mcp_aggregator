@@ -1,0 +1,163 @@
+{
+  "cases": [
+    {
+      "expected": "DENIED",
+      "name": "BAD_ISSUER",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "BAD_AUDIENCE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "BAD_TENANT",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "EXPIRED_JWT",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "UNCONSENTED_USER",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "REVOKED_OAUTH",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "CEDAR_DENY",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "POLICY_OUTAGE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "DIRECT_MCP_BYPASS",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "CATALOG_DRIFT",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "WRITE_EXPANSION",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "REVOKED_EMPLOYEE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "STALE_POLICY",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "WRONG_GITHUB_USER",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "WRONG_REPO",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "WRONG_SCOPE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "BROKER_OUTAGE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "UNVERIFIED_JWT",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "TOOL_INJECTION",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "NO_ORIGINAL_APPROVAL",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "EGRESS_DENY",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "GATEWAY_DOWN",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "UNEXPECTED_TOKEN_REUSE",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "expected": "OFFLINE_ONLY",
+      "name": "local_ed25519_mock_chain_valid",
+      "observed": "OFFLINE_ONLY",
+      "pass": true
+    },
+    {
+      "expected": "DENIED",
+      "name": "altered_final_anchor_rejected",
+      "observed": "DENIED",
+      "pass": true
+    }
+  ],
+  "cloud_calls": 0,
+  "enterprise_bypass_verified": false,
+  "github_issue_created": false,
+  "mode": "OFFLINE_SYNTHETIC_DENIAL_ONLY",
+  "original_logs_authenticated": false,
+  "passed": 25,
+  "real_no_effect_verified": false,
+  "release_ready": false,
+  "total": 25
+}

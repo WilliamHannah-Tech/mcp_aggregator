@@ -1,0 +1,185 @@
+{
+  "gates": [
+    {
+      "id": "I01",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Original employee Entra JWT and live browser PKCE established",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I02",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Actual AgentCore inbound gateway accepted approved caller",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I03",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Cedar policy and original consent verified at write dispatch",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I04",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "User-bound delegated GitHub OAuth and current provider permissions authenticated",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I05",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Dedicated repo, exact create_issue schema and approved tool catalog verified",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I06",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Original employee approval signed and bound to title/body digests",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I07",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Separate Security approver authenticated; one-use approval authorization",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I08",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Durable cross-worker claim and downstream idempotency or reconciliation proven",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I09",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Actual official GitHub MCP creates one approved non-sensitive issue",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I10",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Original GitHub issue URL/node/request id independently retrieved via provider API",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I11",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Provider issue fields and argument SHA256 match original user approval",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I12",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Entra trace/gateway invocation/Agent II/Cedar/broker claim linked to provider receipt",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I13",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Signed audit chain and original provider event independently anchored",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I14",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Audit sanitization and E7-E9 logging, model, queue and storage routes proven",
+      "original_evidence_ref": null,
+      "owner": "DATA_GOVERNANCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I15",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Wrong identity, unauthorized repo, revoked consent and catalog drift yield zero GitHub writes",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I16",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Existing CAMCP-61 read-only agents still unable to issue writes",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I17",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Direct GitHub MCP bypass blocked or independently documented residual risk",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I18",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Timeout, retry and duplicate delivery do not duplicate GitHub issue",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I19",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Provider unknown-outcome reconciliation and rollback drill recorded",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "I20",
+      "independent_reviewer_ref": null,
+      "independent_signature_ref": null,
+      "objective": "Independent Identity, Security, Platform, Audit and Governance signoff",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "UNEXECUTED_LIVE_ACCEPTANCE"
+}

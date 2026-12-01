@@ -1,0 +1,177 @@
+{
+  "cases": [
+    {
+      "expected": "OFFLINE_STRUCTURAL_MATCH",
+      "observed": "OFFLINE_STRUCTURAL_MATCH",
+      "pass": true,
+      "scenario": "local_signed_fixture_structural_only"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_pubkey"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_source_rev"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_signer_ref"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "expired_evidence"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_issue_number"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_issue_url"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_repository"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_arguments_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_title_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_provider_body_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_trace_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_provider_receipt_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_broker_claim_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_approval_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_policy_revision"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_audit_original_source_evidence_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_claim_operation_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_claim_policy_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_claim_claim_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "alter_claim_approval_sha256"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "reject_hidden_field_credential"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "reject_hidden_field_raw_subject"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "no_first_claim"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_request_args"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_policy"
+    },
+    {
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true,
+      "scenario": "wrong_evidence_reference"
+    }
+  ],
+  "cedar_live_verified": false,
+  "gateway_invoked": false,
+  "github_api_invoked": false,
+  "github_issue_created": false,
+  "independent_signatures_verified": false,
+  "mode": "OFFLINE_SIGNED_MOCK_RECEIPT_ONLY",
+  "passed": 27,
+  "production_certified": false,
+  "provider_origin_verified": false,
+  "real_release_ready": false,
+  "total": 27
+}

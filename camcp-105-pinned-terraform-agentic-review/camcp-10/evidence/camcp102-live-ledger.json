@@ -1,0 +1,149 @@
+{
+  "gates": [
+    {
+      "id": "B01",
+      "independent_reviewer_ref": null,
+      "objective": "Genuine original Entra employee subject and tenant verified against signed gateway JWT",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B02",
+      "independent_reviewer_ref": null,
+      "objective": "Live Cedar ENFORCE and current policy revision checked at outbound dispatch",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B03",
+      "independent_reviewer_ref": null,
+      "objective": "Real user OAuth grant bound to original employee and target resource audience",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B04",
+      "independent_reviewer_ref": null,
+      "objective": "Real provider scopes mapped to approved create_issue permission only",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B05",
+      "independent_reviewer_ref": null,
+      "objective": "Dedicated allowlisted demo repository and registered official MCP endpoint",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B06",
+      "independent_reviewer_ref": null,
+      "objective": "Exact provider tool name, schema and synchronized tool catalog pinned at dispatch",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B07",
+      "independent_reviewer_ref": null,
+      "objective": "Authenticated user approval for exact invocation, repo and SHA256 arguments",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B08",
+      "independent_reviewer_ref": null,
+      "objective": "Independent authenticated Security approval on same exact one-use operation",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B09",
+      "independent_reviewer_ref": null,
+      "objective": "Durable globally atomic claim rejects competing Lambda workers and retries",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B10",
+      "independent_reviewer_ref": null,
+      "objective": "MCP provider supports idempotent create or verified unknown-outcome reconciliation",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B11",
+      "independent_reviewer_ref": null,
+      "objective": "Revocation during approval and dispatch reliably denies future action",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B12",
+      "independent_reviewer_ref": null,
+      "objective": "No PR, merge, delete, admin, or existing read-only specialist write escalation",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B13",
+      "independent_reviewer_ref": null,
+      "objective": "Direct GitHub MCP enterprise bypass controls independently tested",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B14",
+      "independent_reviewer_ref": null,
+      "objective": "Classification and E7/E8/E9 egress enforced at every real network hop",
+      "original_evidence_ref": null,
+      "owner": "DATA_GOVERNANCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B15",
+      "independent_reviewer_ref": null,
+      "objective": "Original signed broker reservation and target provider receipt fully correlated",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B16",
+      "independent_reviewer_ref": null,
+      "objective": "Provider failure or timeout cannot duplicate issue; unknown result quarantined",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B17",
+      "independent_reviewer_ref": null,
+      "objective": "Actual approval expiration, target catalog change and replay fail closed",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "B18",
+      "independent_reviewer_ref": null,
+      "objective": "Full rollback drill and independent Security/Identity/operator signoff",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "UNEXECUTED_LIVE_ACCEPTANCE"
+}

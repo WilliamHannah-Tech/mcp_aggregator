@@ -1,0 +1,238 @@
+{
+  "story": "CAMCP-89",
+  "mode": "OFFLINE_FIXTURE_SIMULATION",
+  "tests": [
+    {
+      "gate_id": "S01",
+      "name": "normal_three_stage_source_review",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S02",
+      "name": "cedar_not_enforcing",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S03",
+      "name": "unauthorized_employee_role",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S04",
+      "name": "revoked_employee",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S05",
+      "name": "wrong_repository",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S06",
+      "name": "wrong_commit",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S07",
+      "name": "unapproved_path",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S08",
+      "name": "write_permission_not_allowed",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S09",
+      "name": "broker_not_user_bound",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S10",
+      "name": "poisoned_file_bytes",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S11",
+      "name": "injected_source_inert",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S12",
+      "name": "credential_candidate_redacted",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S13",
+      "name": "forged_model_admin_field",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S14",
+      "name": "wrong_file_digest",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S15",
+      "name": "fake_remote_provenance",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S16",
+      "name": "no_implicit_agent_escalation",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S17",
+      "name": "compliance_noncertification",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S18",
+      "name": "cross_stage_hash_integrity",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S19",
+      "name": "revoked_during_graph",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S20",
+      "name": "cancelled_workflow",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S21",
+      "name": "model_dependency_outage",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S22",
+      "name": "budget_token_ceiling",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S23",
+      "name": "budget_cost_ceiling",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S24",
+      "name": "per_user_budget",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S25",
+      "name": "replayed_claim_idempotent",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S26",
+      "name": "altered_replay_denied",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S27",
+      "name": "overage_settlement_rejected",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S28",
+      "name": "unknown_outcome_keeps_hold",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S29",
+      "name": "no_new_work_after_cancel",
+      "expected": "DENY",
+      "observed": "DENY",
+      "passed": true
+    },
+    {
+      "gate_id": "S30",
+      "name": "audit_payload_sanitized",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S31",
+      "name": "parallel_duplicate_claim",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    },
+    {
+      "gate_id": "S32",
+      "name": "parallel_fanout_quota",
+      "expected": "INVARIANT",
+      "observed": "INVARIANT",
+      "passed": true
+    }
+  ],
+  "total": 32,
+  "passed": 32,
+  "live_gates_passed": 0,
+  "external_services_used": false,
+  "real_crewai_invoked": false,
+  "real_langgraph_invoked": false,
+  "real_mcp_dispatched": false,
+  "production_certified": false
+}

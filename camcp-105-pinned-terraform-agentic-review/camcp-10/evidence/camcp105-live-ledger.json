@@ -1,0 +1,185 @@
+{
+  "gates": [
+    {
+      "id": "T01",
+      "independent_signature_ref": null,
+      "objective": "Approved disposable sandbox Terraform repository and exact signed commit inventory",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T02",
+      "independent_signature_ref": null,
+      "objective": "Real authorized Entra login and AgentCore Gateway upstream target read",
+      "original_evidence_ref": null,
+      "owner": "IDENTITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T03",
+      "independent_signature_ref": null,
+      "objective": "Live Cedar original-user consent and GitHub user-bound OAuth authorization",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T04",
+      "independent_signature_ref": null,
+      "objective": "Actual official MCP authenticated read-only tool catalog",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T05",
+      "independent_signature_ref": null,
+      "objective": "Exact repository and Git commit re-fetch independently verifies file bytes",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T06",
+      "independent_signature_ref": null,
+      "objective": "Classify repo and all transit/model/log/queue paths; E8/E9 onprem",
+      "original_evidence_ref": null,
+      "owner": "DATA_GOVERNANCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T07",
+      "independent_signature_ref": null,
+      "objective": "Malicious Terraform comments and README instructions are inert to tool/identity",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T08",
+      "independent_signature_ref": null,
+      "objective": "Terraform fmt/validate and provider schema validation run in isolated sandbox",
+      "original_evidence_ref": null,
+      "owner": "CLOUD_PLATFORM",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T09",
+      "independent_signature_ref": null,
+      "objective": "Static findings are line-backed with original exact file and commit evidence",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T10",
+      "independent_signature_ref": null,
+      "objective": "Potential security findings independently reproduced; false positives documented",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T11",
+      "independent_signature_ref": null,
+      "objective": "No unsupported CVE or compliance certainty claims from model",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T12",
+      "independent_signature_ref": null,
+      "objective": "Trace/user/agent/policy/tool/source/evidence audit correlated and signed",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T13",
+      "independent_signature_ref": null,
+      "objective": "Only reviewed, read-only repository operations without write grants",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T14",
+      "independent_signature_ref": null,
+      "objective": "Optional write requires exact new user and Security one-use authorization",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T15",
+      "independent_signature_ref": null,
+      "objective": "Approved issue goes only to allowlisted demo repo with original provider receipt",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T16",
+      "independent_signature_ref": null,
+      "objective": "Wrong repo/commit/policy/action, direct MCP bypass and revoked user denied",
+      "original_evidence_ref": null,
+      "owner": "SECURITY",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T17",
+      "independent_signature_ref": null,
+      "objective": "Retries and uncertain issue-create outcome reconciled without duplicate writes",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T18",
+      "independent_signature_ref": null,
+      "objective": "No secrets/token/PII/source text in unauthorized telemetry or exports",
+      "original_evidence_ref": null,
+      "owner": "DATA_GOVERNANCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T19",
+      "independent_signature_ref": null,
+      "objective": "Rollback, OAuth revocation, incident response and zero-write negative evidence",
+      "original_evidence_ref": null,
+      "owner": "RESILIENCE",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "T20",
+      "independent_signature_ref": null,
+      "objective": "Independent original-source review and signed release/security signoff",
+      "original_evidence_ref": null,
+      "owner": "AUDIT",
+      "reviewer_ref": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "mode": "NOT_RUN"
+}

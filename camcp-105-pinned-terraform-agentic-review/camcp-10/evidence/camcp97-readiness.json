@@ -1,0 +1,19 @@
+{
+  "blocked_self_reports": 0,
+  "cloud_tests_executed": false,
+  "enterprise_bypass_verified": false,
+  "evidence_references_matching_pass": 0,
+  "externally_referenced": 0,
+  "failing_self_reports": 0,
+  "independent_signatures_verified": false,
+  "missing_original_evidence": 32,
+  "mode": "CAMCP97_STRUCTURAL_REVIEW_ONLY",
+  "not_run": 32,
+  "original_evidence_authenticated": false,
+  "passing_self_reports": 0,
+  "production_certified": false,
+  "release_ready": false,
+  "source_tree_sha256": "e9c502ee8d1264bddf4edd027f81cfad4c1d9995d2d98172d7968da4c00ace44",
+  "total_gates": 32,
+  "unsupported_pass_refs": 0
+}

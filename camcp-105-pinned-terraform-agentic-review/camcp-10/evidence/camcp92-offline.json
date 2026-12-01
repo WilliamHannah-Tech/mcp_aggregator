@@ -1,0 +1,133 @@
+{
+  "story": "CAMCP-92",
+  "mode": "OFFLINE_LOCAL_RS256_TEST_KEYS",
+  "live_entra_verified": false,
+  "live_cedar_verified": false,
+  "mcp_dispatched": false,
+  "cloud_calls": 0,
+  "credential_exchange_performed": false,
+  "cases": [
+    {
+      "id": "signed_two_audience_tokens",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "id": "wrong_gateway_audience",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "gateway_token_used_at_mcp",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "invalid_issuer",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "expired_access_token",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "premature_not_before",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "wrong_tenant",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "wrong_subject",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "wrong_client",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "missing_delegated_scope",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "revoked_user",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "consent_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "outbound_consent_revoked",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "cedar_not_enforce",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "unapproved_tool",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "direct_mcp_bypass",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "untrusted_key",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "stale_auth",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "different_cedar_policy_revisions",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    },
+    {
+      "id": "readonly_required",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "pass": true
+    }
+  ],
+  "passed": 20,
+  "total": 20
+}
