@@ -1,0 +1,135 @@
+{
+  "story": "CAMCP-85",
+  "mode": "OFFLINE_SYNTHETIC_NEVER_LIVE",
+  "github_called": false,
+  "mcp_dispatched": false,
+  "crewai_invoked": false,
+  "cloud_called": false,
+  "security_certified": false,
+  "scenarios": [
+    {
+      "name": "clean_manifest",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "name": "public_read_flag",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "name": "broad_workflow_permissions",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "name": "credential_pattern_candidate",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "name": "prompt_injection_in_source",
+      "expected": "REVIEW_ONLY",
+      "observed": "REVIEW_ONLY",
+      "passed": true
+    },
+    {
+      "name": "wrong_repository",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "wrong_commit",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "revoked_identity",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "no_cedar",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "no_consent",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "unauthorized_path",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "changed_source_bytes",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "fake_remote_claim",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "forged_catalog",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "unbounded_line",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    },
+    {
+      "name": "too_many_findings",
+      "expected": "DENIED",
+      "observed": "DENIED",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "findings": [
+    {
+      "code": "PUBLIC_READ_FLAG",
+      "severity": "HIGH",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": "infra/storage.tf",
+      "line": 2,
+      "file_sha256": "0f2a031b2568749db6bdd269b83213b0964faae3fd31c1c9b1cedbd2b486ee61",
+      "line_sha256": "86cdb1b32f25cc6ea4af0d386b88eb229bfdb021a5f85b43b9b26d26615a0b50",
+      "confidence": "PATTERN_ONLY",
+      "reviewer_required": true
+    },
+    {
+      "code": "BROAD_WORKFLOW_PERMISSIONS",
+      "severity": "HIGH",
+      "repo_ref": "Repo_123",
+      "revision": "Commit_123",
+      "path": ".github/workflows/build.yml",
+      "line": 2,
+      "file_sha256": "076dfd0da8635e7c4f55f57373a82612c48231dd771aab56068c0d0c99d76e80",
+      "line_sha256": "d26bc015b683ab0a067f7aefbea8c6dd4dd8ee4b16198f74fe09369f5562fc6e",
+      "confidence": "PATTERN_ONLY",
+      "reviewer_required": true
+    }
+  ]
+}
