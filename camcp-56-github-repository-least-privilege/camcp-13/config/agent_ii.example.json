@@ -1,0 +1,13 @@
+{
+  "version": "camcp4-dev-v1",
+  "allowed_routes": ["EXTERNAL_FM", "COMPANY_CLOUD_LLM", "COMPANY_ONPREM_LLM"],
+  "allowed_tools": ["CAMCPDemo___whoami", "CAMCPDemo___gateway_status"],
+  "allowed_capabilities": ["read_status"],
+  "tool_capabilities": {"CAMCPDemo___whoami": ["read_status"], "CAMCPDemo___gateway_status": ["read_status"]},
+  "role_tools": {
+    "MCP_Reader": ["CAMCPDemo___whoami", "CAMCPDemo___gateway_status"],
+    "MCP_Developer": ["CAMCPDemo___whoami", "CAMCPDemo___gateway_status"],
+    "MCP_Admin": ["CAMCPDemo___whoami", "CAMCPDemo___gateway_status"]
+  },
+  "restricted_tools": []
+}
