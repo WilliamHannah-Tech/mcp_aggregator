@@ -1,0 +1,152 @@
+{
+  "schema": "camcp1.foundation.acceptance.v1",
+  "region": "us-east-1",
+  "gates": [
+    {
+      "gate": "F01",
+      "story": "CAMCP-13",
+      "objective": "Recover original source and verify immutable revision",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F02",
+      "story": "CAMCP-13",
+      "objective": "Run CDK synth with expected account and us-east-1",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F03",
+      "story": "CAMCP-13",
+      "objective": "Review GitHub Actions OIDC deploy-role trust",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F04",
+      "story": "CAMCP-14",
+      "objective": "Check runtime IAM least privilege and deny wildcard grants",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F05",
+      "story": "CAMCP-14",
+      "objective": "Verify customer-managed KMS and key access boundaries",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F06",
+      "story": "CAMCP-15",
+      "objective": "Verify DynamoDB partitioning TTL and conditional write semantics",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F07",
+      "story": "CAMCP-15",
+      "objective": "Verify S3 block-public-access encryption and versioning",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F08",
+      "story": "CAMCP-16",
+      "objective": "Verify log retention redaction and CloudTrail event scope",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F09",
+      "story": "CAMCP-16",
+      "objective": "Verify budget and health alarms delivery",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F10",
+      "story": "CAMCP-17",
+      "objective": "Deploy smoke Lambda under narrowly scoped role",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F11",
+      "story": "CAMCP-17",
+      "objective": "Exercise SQS redrive, DLQ and duplicate deliveries",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F12",
+      "story": "CAMCP-18",
+      "objective": "Verify no-baseline-NAT and no-standing-compute assumptions",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F13",
+      "story": "CAMCP-18",
+      "objective": "Test approved and blocked network paths",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F14",
+      "story": "CAMCP-19",
+      "objective": "Independent DEV deploy and idempotent repeat",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F15",
+      "story": "CAMCP-19",
+      "objective": "Teardown only sandbox-owned resources",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    },
+    {
+      "gate": "F16",
+      "story": "CAMCP-19",
+      "objective": "Independent evidence and CAMCP-2/3 output handoff",
+      "status": "NOT_RUN",
+      "evidence_sha256": "",
+      "evidence_ref": "",
+      "reviewer_ref": ""
+    }
+  ],
+  "live_cloud_test_executed": false,
+  "production_certified": false
+}
